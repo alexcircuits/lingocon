@@ -338,6 +338,30 @@
   font-variation-settings: normal;
 }
 
+/* Custom script writing direction (Language.scriptDirection, set by FontLoader).
+   Scripts mapped onto Latin code points have no bidi direction of their own, so
+   right to left needs bidi-override to reorder them. Form fields keep the default
+   direction: editing text in a reversed or vertical field is impractical. */
+html[data-script-direction="rtl"] :is(.font-custom-script, .font-custom-script-mono):not(input, textarea) {
+  direction: rtl;
+  unicode-bidi: bidi-override;
+}
+
+/* Vertical: columns run top to bottom and stack right to left. writing-mode only takes
+   effect on a box with its own flow, so inline runs become inline-blocks; block elements
+   (headings, card titles) keep their display. max-height keeps long text on screen: it
+   wraps into further columns instead. */
+html[data-script-direction="vertical-rl"] :is(.font-custom-script, .font-custom-script-mono):not(input, textarea) {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  max-height: 70vh;
+}
+
+html[data-script-direction="vertical-rl"] :is(span, a, em, strong, b, i, label):is(.font-custom-script, .font-custom-script-mono) {
+  display: inline-block;
+  vertical-align: top;
+}
+
 .animate-scroll {
   animation: scroll var(--animation-duration, 40s) var(--animation-direction, forwards) linear infinite;
 }

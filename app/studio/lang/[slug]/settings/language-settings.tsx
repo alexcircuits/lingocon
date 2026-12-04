@@ -18,6 +18,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { Slider } from "@/components/ui/slider"
+import { SCRIPT_DIRECTIONS, scriptDirectionStyle, toScriptDirection, type ScriptDirection } from "@/lib/constants/script-direction"
 import { Switch } from "@/components/ui/switch"
 import {
   Popover,
@@ -71,6 +72,7 @@ interface LanguageSettingsProps {
     fontUrl?: string | null
     fontFamily?: string | null
     fontScale: number
+    scriptDirection?: string | null
     allowsDiacritics?: boolean
     allowForking?: boolean
     acceptRomanizedAnswers?: boolean
@@ -128,6 +130,7 @@ export function LanguageSettings({ language, isOwner = false }: LanguageSettings
     fontUrl: language.fontUrl || "",
     fontFamily: language.fontFamily || "",
     fontScale: language.fontScale || 1.0,
+    scriptDirection: toScriptDirection(language.scriptDirection) as ScriptDirection,
     allowsDiacritics: language.allowsDiacritics ?? false,
     allowForking: language.allowForking ?? false,
     acceptRomanizedAnswers: language.acceptRomanizedAnswers ?? false,
@@ -156,6 +159,7 @@ export function LanguageSettings({ language, isOwner = false }: LanguageSettings
         fontUrl: formData.fontUrl || null,
         fontFamily: formData.fontFamily || null,
         fontScale: Number(formData.fontScale),
+        scriptDirection: formData.scriptDirection,
         allowsDiacritics: Boolean(formData.allowsDiacritics),
         allowForking: Boolean(formData.allowForking),
         acceptRomanizedAnswers: Boolean(formData.acceptRomanizedAnswers),
@@ -396,16 +400,41 @@ export function LanguageSettings({ language, isOwner = false }: LanguageSettings
                   </div>
                 </div>
 
-                {formData.fontUrl && (
+                                <div className="space-y-2">
+                  <div className="flex items-center justify-between">
+                    <Label htmlFor="scriptDirection">{t("scriptDirectionLabel")}</Label>
+                    <span className="text-xs text-muted-foreground">{t("scriptDirectionHint")}</span>
+                  </div>
+                  <Select
+                    value={formData.scriptDirection}
+                    onValueChange={(value) => setFormData({ ...formData, scriptDirection: toScriptDirection(value) })}
+                    disabled={locked}
+                  >
+                    <SelectTrigger id="scriptDirection">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {SCRIPT_DIRECTIONS.map((direction) => (
+                        <SelectItem key={direction} value={direction}>
+                          {t(`scriptDirection_${direction.replace("-", "_")}`)}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </div>
+
+{formData.fontUrl && (
                   <div className="space-y-2">
                     <Label>{t("fontPreviewLabel")}</Label>
                     <div className="p-4 rounded-lg border border-border/40 bg-secondary/20 overflow-hidden">
                       <FontPreviewLoader fontUrl={formData.fontUrl} />
                       <p
-                        className="text-2xl break-all"
+                        className={formData.scriptDirection === "vertical-rl" ? "text-2xl" : "text-2xl break-all"}
                         style={{
                           fontFamily: "'PreviewFont', sans-serif",
-                          fontSize: `${formData.fontScale}em`
+                          fontSize: `${formData.fontScale}em`,
+                          ...scriptDirectionStyle(formData.scriptDirection),
+                          ...(formData.scriptDirection === "vertical-rl" ? { height: "12em" } : {}),
                         }}
                         contentEditable
                         suppressContentEditableWarning

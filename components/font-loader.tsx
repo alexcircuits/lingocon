@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
+import { DEFAULT_SCRIPT_DIRECTION, toScriptDirection } from "@/lib/constants/script-direction"
 
 /**
  * An uploaded script font is one file of one weight. Registered without a weight it counts as
@@ -15,9 +16,11 @@ interface FontLoaderProps {
     fontUrl?: string | null
     fontFamily?: string | null
     fontScale?: number
+    /** "ltr" | "rtl" | "vertical-rl"; any other value is treated as "ltr". */
+    scriptDirection?: string | null
 }
 
-export function FontLoader({ fontUrl, fontFamily, fontScale = 1.0 }: FontLoaderProps) {
+export function FontLoader({ fontUrl, fontFamily, fontScale = 1.0, scriptDirection }: FontLoaderProps) {
     useEffect(() => {
         if (!fontUrl) return
 
@@ -43,6 +46,21 @@ export function FontLoader({ fontUrl, fontFamily, fontScale = 1.0 }: FontLoaderP
             document.documentElement.style.removeProperty('--language-font-scale')
         }
     }, [fontUrl, fontFamily, fontScale])
+
+    // The direction only applies to text set in the custom font, so it is tied to fontUrl:
+    // forcing Latin fallback text right to left or vertical would garble it.
+    useEffect(() => {
+        const direction = toScriptDirection(scriptDirection)
+        if (!fontUrl || direction === DEFAULT_SCRIPT_DIRECTION) return
+
+        const root = document.documentElement
+        root.dataset.scriptDirection = direction
+
+        return () => {
+            // Only clear it if no other loader has replaced it in the meantime.
+            if (root.dataset.scriptDirection === direction) delete root.dataset.scriptDirection
+        }
+    }, [fontUrl, scriptDirection])
 
     return null
 }
