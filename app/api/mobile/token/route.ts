@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server"
-import { exchangeAuthorizationCode } from "@/lib/services/mobile-auth"
+import { exchangeAuthorizationCode, revokeRawToken } from "@/lib/services/mobile-auth"
+import { extractBearer } from "@/lib/services/extension-token"
 
 export const dynamic = "force-dynamic"
 
@@ -27,4 +28,13 @@ export async function POST(request: NextRequest) {
     { token: result.token, expiresAt: result.expiresAt.toISOString() },
     { headers: { "Cache-Control": "no-store" } }
   )
+}
+
+/** DELETE /api/mobile/token — signs this device out by revoking the bearer token it sends. */
+export async function DELETE(request: NextRequest) {
+  const raw = extractBearer(request.headers.get("Authorization"))
+  if (!raw || !(await revokeRawToken(raw))) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
+  }
+  return NextResponse.json({ success: true })
 }

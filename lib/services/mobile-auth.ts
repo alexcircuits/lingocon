@@ -116,3 +116,13 @@ export async function exchangeAuthorizationCode(
   const { rawToken, expiresAt } = await issueExtensionToken(userId, name)
   return { token: rawToken, expiresAt, userId }
 }
+
+/** Revokes just the presented token (sign-out on one device leaves the others signed in). */
+export async function revokeRawToken(raw: string): Promise<boolean> {
+  const { prisma } = await import("@/lib/prisma")
+  const { count } = await prisma.extensionToken.updateMany({
+    where: { tokenHash: createHash("sha256").update(raw).digest("hex"), revokedAt: null },
+    data: { revokedAt: new Date() },
+  })
+  return count > 0
+}

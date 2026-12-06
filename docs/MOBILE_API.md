@@ -15,7 +15,8 @@ validation, permission scopes, activity log and cache revalidation behave identi
 4. The app calls `POST /api/mobile/token` with `{ code, code_verifier, device_name? }` and gets
    `{ token, expiresAt }`. Codes are HMAC-signed with `AUTH_SECRET` and live 2 minutes.
 
-Only `lingocon://auth/callback` is accepted as redirect URI.
+Only `lingocon://auth/callback` is accepted as redirect URI. `DELETE /api/mobile/token` (with the
+bearer token) signs that one device out.
 
 ## Endpoints (`Authorization: Bearer <token>`)
 
