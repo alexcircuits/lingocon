@@ -6,7 +6,8 @@ export const CONSONANT_PLACES = [
 
 export const CONSONANT_MANNERS = [
     "Plosive", "Nasal", "Trill", "Tap/Flap", "Fricative",
-    "Lateral fricative", "Affricate", "Approximant", "Lateral approximant"
+    "Lateral fricative", "Affricate", "Lateral affricate", "Approximant", "Lateral approximant",
+    "Implosive", "Click"
 ] as const
 
 // Map IPA symbols to place/manner
@@ -35,6 +36,8 @@ export const IPA_CONSONANT_MAP: Record<string, { place: string; manner: string; 
     "ʙ": { place: "Bilabial", manner: "Trill", voiced: true },
     "r": { place: "Alveolar", manner: "Trill", voiced: true },
     "ʀ": { place: "Uvular", manner: "Trill", voiced: true },
+    // Withdrawn IPA letter for the alveolar fricative trill (Czech ř), now r̝
+    "ɼ": { place: "Alveolar", manner: "Trill", voiced: true },
     "ⱱ": { place: "Labiodental", manner: "Tap/Flap", voiced: true },
     "ɾ": { place: "Alveolar", manner: "Tap/Flap", voiced: true },
     "ɽ": { place: "Retroflex", manner: "Tap/Flap", voiced: true },
@@ -63,12 +66,14 @@ export const IPA_CONSONANT_MAP: Record<string, { place: string; manner: string; 
     "ɦ": { place: "Glottal", manner: "Fricative", voiced: true },
     "ɬ": { place: "Alveolar", manner: "Lateral fricative", voiced: false },
     "ɮ": { place: "Alveolar", manner: "Lateral fricative", voiced: true },
-    // Alveolo-palatal fricatives (mapped to Postalveolar for chart placement)
+    // Alveolo-palatals (mapped to Postalveolar for chart placement, together
+    // with the affricates tɕ dʑ below)
     "ɕ": { place: "Postalveolar", manner: "Fricative", voiced: false },
     "ʑ": { place: "Postalveolar", manner: "Fricative", voiced: true },
-    // Epiglottal (mapped to Pharyngeal for chart placement)
-    "ʜ": { place: "Pharyngeal", manner: "Trill", voiced: false },
-    "ʢ": { place: "Pharyngeal", manner: "Trill", voiced: true },
+    // Epiglottal (mapped to Pharyngeal for chart placement). The IPA chart
+    // lists ʜ ʢ as epiglottal fricatives (trilled realisations are common).
+    "ʜ": { place: "Pharyngeal", manner: "Fricative", voiced: false },
+    "ʢ": { place: "Pharyngeal", manner: "Fricative", voiced: true },
     "ʡ": { place: "Pharyngeal", manner: "Plosive", voiced: false },
     // Approximants
     "ʋ": { place: "Labiodental", manner: "Approximant", voiced: true },
@@ -79,26 +84,58 @@ export const IPA_CONSONANT_MAP: Record<string, { place: string; manner: string; 
     "l": { place: "Alveolar", manner: "Lateral approximant", voiced: true },
     "ɫ": { place: "Alveolar", manner: "Lateral approximant", voiced: true },
     "ɭ": { place: "Retroflex", manner: "Lateral approximant", voiced: true },
-    "ɼ": { place: "Dental", manner: "Fricative", voiced: true },
     "ʎ": { place: "Palatal", manner: "Lateral approximant", voiced: true },
     "ʟ": { place: "Velar", manner: "Lateral approximant", voiced: true },
     "w": { place: "Velar", manner: "Approximant", voiced: true },
     "ʍ": { place: "Velar", manner: "Fricative", voiced: false },
+    // Swedish sj-sound, "simultaneous ʃ and x"; placed with x
+    "ɧ": { place: "Velar", manner: "Fricative", voiced: false },
     "ɥ": { place: "Palatal", manner: "Approximant", voiced: true },
     // Affricates
     "ts": { place: "Alveolar", manner: "Affricate", voiced: false },
     "dz": { place: "Alveolar", manner: "Affricate", voiced: true },
     "tʃ": { place: "Postalveolar", manner: "Affricate", voiced: false },
     "dʒ": { place: "Postalveolar", manner: "Affricate", voiced: true },
-    "tɕ": { place: "Palatal", manner: "Affricate", voiced: false },
-    "dʑ": { place: "Palatal", manner: "Affricate", voiced: true },
+    "tɕ": { place: "Postalveolar", manner: "Affricate", voiced: false },
+    "dʑ": { place: "Postalveolar", manner: "Affricate", voiced: true },
     "ʈʂ": { place: "Retroflex", manner: "Affricate", voiced: false },
     "ɖʐ": { place: "Retroflex", manner: "Affricate", voiced: true },
-    "pf": { place: "Bilabial", manner: "Affricate", voiced: false },
-    "bv": { place: "Bilabial", manner: "Affricate", voiced: true },
+    // Mandarin and Polish retroflex affricates are often written with plain t/d
+    "tʂ": { place: "Retroflex", manner: "Affricate", voiced: false },
+    "dʐ": { place: "Retroflex", manner: "Affricate", voiced: true },
+    // Labiodental affricates (German Pf): the release is labiodental
+    "pf": { place: "Labiodental", manner: "Affricate", voiced: false },
+    "bv": { place: "Labiodental", manner: "Affricate", voiced: true },
     "kx": { place: "Velar", manner: "Affricate", voiced: false },
     "gɣ": { place: "Velar", manner: "Affricate", voiced: true },
     "ɡɣ": { place: "Velar", manner: "Affricate", voiced: true },
+    "tθ": { place: "Dental", manner: "Affricate", voiced: false },
+    "dð": { place: "Dental", manner: "Affricate", voiced: true },
+    "qχ": { place: "Uvular", manner: "Affricate", voiced: false },
+    "ɢʁ": { place: "Uvular", manner: "Affricate", voiced: true },
+    // Older single-character affricate ligatures (U+02A3–U+02A8)
+    "ʦ": { place: "Alveolar", manner: "Affricate", voiced: false },
+    "ʣ": { place: "Alveolar", manner: "Affricate", voiced: true },
+    "ʧ": { place: "Postalveolar", manner: "Affricate", voiced: false },
+    "ʤ": { place: "Postalveolar", manner: "Affricate", voiced: true },
+    "ʨ": { place: "Postalveolar", manner: "Affricate", voiced: false },
+    "ʥ": { place: "Postalveolar", manner: "Affricate", voiced: true },
+    // Lateral affricates (Nahuatl tl, Navajo dl)
+    "tɬ": { place: "Alveolar", manner: "Lateral affricate", voiced: false },
+    "dɮ": { place: "Alveolar", manner: "Lateral affricate", voiced: true },
+    // Voiced implosives
+    "ɓ": { place: "Bilabial", manner: "Implosive", voiced: true },
+    "ɗ": { place: "Alveolar", manner: "Implosive", voiced: true },
+    "ʄ": { place: "Palatal", manner: "Implosive", voiced: true },
+    "ɠ": { place: "Velar", manner: "Implosive", voiced: true },
+    "ʛ": { place: "Uvular", manner: "Implosive", voiced: true },
+    // Clicks. ǃ is (post)alveolar, ǂ palatoalveolar (charted as Palatal) and
+    // ǁ the alveolar lateral click.
+    "ʘ": { place: "Bilabial", manner: "Click", voiced: false },
+    "ǀ": { place: "Dental", manner: "Click", voiced: false },
+    "ǃ": { place: "Postalveolar", manner: "Click", voiced: false },
+    "ǂ": { place: "Palatal", manner: "Click", voiced: false },
+    "ǁ": { place: "Alveolar", manner: "Click", voiced: false },
 }
 
 // IPA vowel positions
@@ -181,6 +218,9 @@ export const IPA_VOWEL_MAP: Record<string, { height: string; backness: string; r
     "ä": { height: "Open", backness: "Central", rounded: false },
     "ɑ": { height: "Open", backness: "Back", rounded: false },
     "ɒ": { height: "Open", backness: "Back", rounded: true },
+    // Rhotacized (r-coloured) central vowels, as in American English
+    "ɚ": { height: "Mid", backness: "Central", rounded: false },
+    "ɝ": { height: "Open-mid", backness: "Central", rounded: false },
 }
 
 /** A single consonant-chart cell: the voiceless and voiced phonemes at one
