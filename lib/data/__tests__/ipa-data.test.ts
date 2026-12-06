@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest"
-import { getBaseIpa, getPhonemeKind, buildConsonantChart } from "@/lib/data/ipa-data"
+import { getBaseIpa, getPhonemeKind, buildConsonantChart, IPA_CONSONANT_MAP, IPA_VOWEL_MAP, CONSONANT_PLACES, CONSONANT_MANNERS } from "@/lib/data/ipa-data"
 
 describe("getBaseIpa", () => {
     it("returns plain letters unchanged", () => {
@@ -94,5 +94,73 @@ describe("buildConsonantChart", () => {
         const { places, manners } = buildConsonantChart(["t", "a", "€"])
         expect(manners).toEqual(["Plosive"])
         expect(places).toEqual(["Alveolar"])
+    })
+})
+
+describe("IPA consonant map", () => {
+    const place = (s: string) => IPA_CONSONANT_MAP[s]
+    const places: readonly string[] = CONSONANT_PLACES
+    const manners: readonly string[] = CONSONANT_MANNERS
+
+    it("only uses places and manners that the chart can show", () => {
+        for (const [symbol, info] of Object.entries(IPA_CONSONANT_MAP)) {
+            expect(places, symbol).toContain(info.place)
+            expect(manners, symbol).toContain(info.manner)
+        }
+    })
+
+    it("classifies implosives and clicks (offered by the IPA keyboard)", () => {
+        for (const s of ["ɓ", "ɗ", "ʄ", "ɠ", "ʛ"]) {
+            expect(place(s)).toMatchObject({ manner: "Implosive", voiced: true })
+        }
+        expect(place("ʘ")).toMatchObject({ place: "Bilabial", manner: "Click" })
+        expect(place("ǀ")).toMatchObject({ place: "Dental", manner: "Click" })
+        expect(place("ǃ")).toMatchObject({ place: "Postalveolar", manner: "Click" })
+        expect(place("ǂ")).toMatchObject({ place: "Palatal", manner: "Click" })
+        expect(place("ǁ")).toMatchObject({ place: "Alveolar", manner: "Click" })
+        expect(getPhonemeKind("ǃ˞")).toBe("consonant") // retroflex click
+    })
+
+    it("places ɼ (withdrawn letter for Czech ř) as an alveolar trill", () => {
+        expect(place("ɼ")).toMatchObject({ place: "Alveolar", manner: "Trill", voiced: true })
+    })
+
+    it("treats epiglottal ʜ ʢ as fricatives, as on the IPA chart", () => {
+        expect(place("ʜ")).toMatchObject({ manner: "Fricative", voiced: false })
+        expect(place("ʢ")).toMatchObject({ manner: "Fricative", voiced: true })
+    })
+
+    it("keeps alveolo-palatal fricatives and affricates in the same column", () => {
+        expect(place("tɕ").place).toBe(place("ɕ").place)
+        expect(place("dʑ").place).toBe(place("ʑ").place)
+    })
+
+    it("charts each affricate at the place of its release", () => {
+        expect(place("pf").place).toBe(place("f").place)
+        expect(place("bv").place).toBe(place("v").place)
+        expect(place("tʂ").place).toBe(place("ʂ").place)
+        expect(place("tθ").place).toBe(place("θ").place)
+        expect(place("qχ").place).toBe(place("χ").place)
+    })
+
+    it("classifies lateral affricates and old affricate ligatures", () => {
+        expect(getPhonemeKind("t͡ɬ")).toBe("consonant")
+        expect(place("tɬ")).toMatchObject({ place: "Alveolar", manner: "Lateral affricate" })
+        for (const [ligature, digraph] of [["ʦ", "ts"], ["ʣ", "dz"], ["ʧ", "tʃ"], ["ʤ", "dʒ"], ["ʨ", "tɕ"], ["ʥ", "dʑ"]]) {
+            expect(place(ligature), ligature).toEqual(place(digraph))
+        }
+    })
+
+    it("charts implosives in their own row after the pulmonic rows", () => {
+        const { manners } = buildConsonantChart(["ɓ", "b", "ǃ"])
+        expect(manners).toEqual(["Plosive", "Implosive", "Click"])
+    })
+})
+
+describe("IPA vowel map", () => {
+    it("classifies the rhotacized vowels ɚ and ɝ", () => {
+        expect(IPA_VOWEL_MAP["ɚ"]).toEqual({ height: "Mid", backness: "Central", rounded: false })
+        expect(IPA_VOWEL_MAP["ɝ"]).toEqual({ height: "Open-mid", backness: "Central", rounded: false })
+        expect(getPhonemeKind("ɚ")).toBe("vowel")
     })
 })

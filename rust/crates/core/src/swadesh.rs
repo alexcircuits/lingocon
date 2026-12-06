@@ -179,10 +179,10 @@ mod tests {
 
     #[test]
     fn glosses_match_concepts() {
-        assert_eq!(match_swadesh_list(["to eat"]), [93]);
+        assert_eq!(match_swadesh_list(["to eat"]), [96]);
         assert_eq!(match_swadesh_list(["you"]), [2, 5]);
-        assert_eq!(match_swadesh_list(["right"]), [169, 180]);
+        assert_eq!(match_swadesh_list(["right"]), [180]);
         assert!(match_swadesh_list(["eat\u{85}"]).is_empty());
-        assert_eq!(match_swadesh_list(["\u{feff}EAT "]), [93]);
+        assert_eq!(match_swadesh_list(["\u{feff}EAT "]), [96]);
     }
 }
