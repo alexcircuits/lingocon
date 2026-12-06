@@ -53,7 +53,7 @@ describe("Rust lexicon parity fixtures", () => {
       'Entry "ax" references a missing paradigm',
     ])
     expect(expected.total).toBe(2)
-    expect(expected.matchedIds).toEqual([2, 5, 93])
+    expect(expected.matchedIds).toEqual([2, 5, 96])
   })
 
   // The exhaustive Unicode snapshot describes the engine, not the repository, so it can only be
