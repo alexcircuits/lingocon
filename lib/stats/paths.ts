@@ -65,6 +65,7 @@ export const PAGE_ROUTES = [
   "/learn/leagues",
   "/learn/quests",
   "/login",
+  "/mobile/authorize",
   "/modules",
   "/modules/[slug]",
   "/modules/docs",
