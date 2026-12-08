@@ -23,7 +23,7 @@ async function getLessonData(lessonId: string, userId: string) {
           language: {
             select: {
               id: true, name: true, slug: true, visibility: true,
-              fontUrl: true, fontFamily: true, fontScale: true,
+              fontUrl: true, fontFamily: true, fontScale: true, scriptDirection: true,
               acceptRomanizedAnswers: true,
               scriptSymbols: {
                 select: { symbol: true, capitalSymbol: true, latin: true },
@@ -210,6 +210,7 @@ export default async function LessonPage({
         fontUrl={lesson.course.language.fontUrl}
         fontFamily={lesson.course.language.fontFamily}
         fontScale={lesson.course.language.fontScale ?? 1}
+        scriptDirection={lesson.course.language.scriptDirection}
         scriptSymbols={lesson.course.language.scriptSymbols}
         acceptRomanizedAnswers={lesson.course.language.acceptRomanizedAnswers ?? false}
       />
