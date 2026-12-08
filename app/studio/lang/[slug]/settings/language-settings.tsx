@@ -33,6 +33,7 @@ import { ExportDataCard } from "./export-data-card"
 import { DeleteLanguageCard } from "./delete-language-card"
 import { TTS_VOICES } from "@/lib/constants/tts"
 import { useStudioAccess } from "@/components/studio-access"
+import { SCRIPT_FONT_DESCRIPTORS } from "@/components/font-loader"
 
 // The flag designer's code loads after the page is interactive (it renders on the server as its
 // trigger button); a client-side navigation shows the same button, inert, until it arrives.
@@ -703,7 +704,7 @@ function FontPreviewLoader({ fontUrl }: { fontUrl: string }) {
   useEffect(() => {
     let face: FontFace | null = null
     try {
-      face = new FontFace("PreviewFont", `url(${JSON.stringify(fontUrl)})`)
+      face = new FontFace("PreviewFont", `url(${JSON.stringify(fontUrl)})`, SCRIPT_FONT_DESCRIPTORS)
     } catch {
       return
     }

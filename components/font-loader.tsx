@@ -2,6 +2,15 @@
 
 import { useEffect } from "react"
 
+/**
+ * An uploaded script font is one file of one weight. Registered without a weight it counts as
+ * "normal", so bold text (headwords, titles) made the browser fake a bold by tracing each glyph's
+ * outline. In fonts whose letters are built from overlapping or reversed contours, which hand-made
+ * conscript fonts often are, that trace shows as hollow, outlined letters. Claiming the whole
+ * weight range makes the browser draw the real glyphs at any weight.
+ */
+export const SCRIPT_FONT_DESCRIPTORS: FontFaceDescriptors = { weight: "1 1000" }
+
 interface FontLoaderProps {
     fontUrl?: string | null
     fontFamily?: string | null
@@ -15,7 +24,7 @@ export function FontLoader({ fontUrl, fontFamily, fontScale = 1.0 }: FontLoaderP
         const fontName = fontFamily || "CustomLanguageFont"
 
         // Create new font face
-        const font = new FontFace(fontName, `url(${JSON.stringify(fontUrl)})`)
+        const font = new FontFace(fontName, `url(${JSON.stringify(fontUrl)})`, SCRIPT_FONT_DESCRIPTORS)
 
         font.load().then((loadedFont) => {
             // Add font to document

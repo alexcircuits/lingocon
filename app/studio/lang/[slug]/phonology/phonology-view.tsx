@@ -155,7 +155,7 @@ export function PhonologyView({ languageId, metadata, symbolIpas }: PhonologyVie
         } else if (kind === "vowel") {
             setCustomVowels(prev => prev.includes(cleaned) ? prev : [...prev, cleaned])
         } else {
-            toast.error(t("unrecognizedSymbol"))
+            toast.error(t("unrecognizedSymbol", { symbol: cleaned }))
         }
     }, [t])
 

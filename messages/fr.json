@@ -845,7 +845,7 @@
       "savingPhonology": "Enregistrement…",
       "saveSuccess": "Paramètres de phonologie enregistrés",
       "saveError": "Échec de l'enregistrement",
-      "unrecognizedSymbol": "Ce symbole n'est pas reconnu comme consonne ou voyelle dans le tableau",
+      "unrecognizedSymbol": "Le tableau ne connaît pas « {symbol} ». Ajoutez un son à la fois : une lettre de base, avec ses diacritiques éventuels.",
       "remove": "Retirer",
       "composeHintVowel": "Touchez une voyelle de base, puis les diacritiques, puis Ajouter",
       "composeHintConsonant": "Touchez une consonne de base, puis les diacritiques, puis Ajouter",

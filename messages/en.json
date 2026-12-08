@@ -845,7 +845,7 @@
       "savingPhonology": "Saving...",
       "saveSuccess": "Phonology settings saved",
       "saveError": "Failed to save",
-      "unrecognizedSymbol": "This symbol is not recognized as a consonant or vowel in the chart",
+      "unrecognizedSymbol": "The chart doesn't know “{symbol}”. Add one sound at a time: a base letter, plus any diacritics.",
       "remove": "Remove",
       "composeHintVowel": "Tap a base vowel, then diacritics, then Add",
       "composeHintConsonant": "Tap a base consonant, then diacritics, then Add",

@@ -6,7 +6,8 @@ export const CONSONANT_PLACES = [
 
 export const CONSONANT_MANNERS = [
     "Plosive", "Nasal", "Trill", "Tap/Flap", "Fricative",
-    "Lateral fricative", "Affricate", "Approximant", "Lateral approximant"
+    "Lateral fricative", "Affricate", "Approximant", "Lateral approximant",
+    "Implosive", "Click"
 ] as const
 
 // Map IPA symbols to place/manner
@@ -66,6 +67,8 @@ export const IPA_CONSONANT_MAP: Record<string, { place: string; manner: string; 
     // Alveolo-palatal fricatives (mapped to Postalveolar for chart placement)
     "ɕ": { place: "Postalveolar", manner: "Fricative", voiced: false },
     "ʑ": { place: "Postalveolar", manner: "Fricative", voiced: true },
+    // Sj-sound (simultaneous ʃ and x; mapped to Postalveolar like the above)
+    "ɧ": { place: "Postalveolar", manner: "Fricative", voiced: false },
     // Epiglottal (mapped to Pharyngeal for chart placement)
     "ʜ": { place: "Pharyngeal", manner: "Trill", voiced: false },
     "ʢ": { place: "Pharyngeal", manner: "Trill", voiced: true },
@@ -99,6 +102,18 @@ export const IPA_CONSONANT_MAP: Record<string, { place: string; manner: string; 
     "kx": { place: "Velar", manner: "Affricate", voiced: false },
     "gɣ": { place: "Velar", manner: "Affricate", voiced: true },
     "ɡɣ": { place: "Velar", manner: "Affricate", voiced: true },
+    // Implosives (the IPA keyboard offers them under "Clicks & other")
+    "ɓ": { place: "Bilabial", manner: "Implosive", voiced: true },
+    "ɗ": { place: "Alveolar", manner: "Implosive", voiced: true },
+    "ʄ": { place: "Palatal", manner: "Implosive", voiced: true },
+    "ɠ": { place: "Velar", manner: "Implosive", voiced: true },
+    "ʛ": { place: "Uvular", manner: "Implosive", voiced: true },
+    // Clicks (voiceless column; the lateral click shares the alveolar cell)
+    "ʘ": { place: "Bilabial", manner: "Click", voiced: false },
+    "ǀ": { place: "Dental", manner: "Click", voiced: false },
+    "ǃ": { place: "Alveolar", manner: "Click", voiced: false },
+    "ǁ": { place: "Alveolar", manner: "Click", voiced: false },
+    "ǂ": { place: "Palatal", manner: "Click", voiced: false },
 }
 
 // IPA vowel positions
@@ -123,6 +138,9 @@ export function getBaseIpa(symbol: string): string {
         .normalize("NFD")
         .replace(/[\u0300-\u036f\u1dc0-\u1dff]/g, "") // combining marks
         .replace(/[\u02b0-\u02ff]/g, "") // spacing modifier letters: aspiration, labialization, length, etc.
+        // Superscript letters outside that block: prenasalization and nasal release (ᵐb ⁿd ᵑɡ dⁿ),
+        // labial-palatalization (ᶣ), and the extra tone letters (꜒ ꜖).
+        .replace(/[\u1d2c-\u1d6a\u1d9b-\u1dbf\u2070-\u209f\ua700-\ua71f]/g, "")
 }
 
 /**
@@ -181,6 +199,9 @@ export const IPA_VOWEL_MAP: Record<string, { height: string; backness: string; r
     "ä": { height: "Open", backness: "Central", rounded: false },
     "ɑ": { height: "Open", backness: "Back", rounded: false },
     "ɒ": { height: "Open", backness: "Back", rounded: true },
+    // Rhotic vowels (the keyboard offers them with the diacritics)
+    "ɚ": { height: "Mid", backness: "Central", rounded: false },
+    "ɝ": { height: "Open-mid", backness: "Central", rounded: false },
 }
 
 /** A single consonant-chart cell: the voiceless and voiced phonemes at one

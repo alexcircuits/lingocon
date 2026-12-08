@@ -845,7 +845,7 @@
       "savingPhonology": "Oc'h enrollañ...",
       "saveSuccess": "Arventennoù fonologiezh enrollet",
       "saveError": "C'hwitet war an enrollañ",
-      "unrecognizedSymbol": "N'eo ket anavezet an arouezenn-mañ evel ur gensonenn pe ur vogalenn en daolenn",
+      "unrecognizedSymbol": "N'anavez ket an daolenn « {symbol} ». Ouzhpennit ur son bep tro : ul lizherenn diazez, gant he diakritikoù mar bez.",
       "remove": "Dilemel",
       "composeHintVowel": "Pouezañ war ur vogalenn ziazez, neuze war ur sin diakritek, hag Ouzhpennañ",
       "composeHintConsonant": "Pouezañ war ur gensonenn ziazez, neuze war ur sin diakritek, hag Ouzhpennañ",
