@@ -16,7 +16,7 @@ interface FontLoaderProps {
     fontUrl?: string | null
     fontFamily?: string | null
     fontScale?: number
-    /** "ltr" | "rtl" | "vertical-rl"; any other value is treated as "ltr". */
+    /** "ltr" | "rtl" | "vertical-rl" | "vertical-rl-sideways"; any other value is treated as "ltr". */
     scriptDirection?: string | null
 }
 

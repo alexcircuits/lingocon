@@ -351,13 +351,25 @@ html[data-script-direction="rtl"] :is(.font-custom-script, .font-custom-script-m
    effect on a box with its own flow, so inline runs become inline-blocks; block elements
    (headings, card titles) keep their display. max-height keeps long text on screen: it
    wraps into further columns instead. */
-html[data-script-direction="vertical-rl"] :is(.font-custom-script, .font-custom-script-mono):not(input, textarea) {
+html[data-script-direction^="vertical-rl"] :is(.font-custom-script, .font-custom-script-mono):not(input, textarea) {
   writing-mode: vertical-rl;
   text-orientation: upright;
   max-height: 70vh;
 }
 
-html[data-script-direction="vertical-rl"] :is(span, a, em, strong, b, i, label):is(.font-custom-script, .font-custom-script-mono) {
+/* A sideways font is drawn turned 90° counter-clockwise; shaping it as horizontal text and
+   letting the browser turn the run back keeps joins intact in every engine (WebKit included).
+   Its glyphs would lie on their side in a text box, so form fields fall back to the UI font
+   and show the romanization while you type. */
+html[data-script-direction="vertical-rl-sideways"] :is(.font-custom-script, .font-custom-script-mono):not(input, textarea) {
+  text-orientation: sideways;
+}
+
+html[data-script-direction="vertical-rl-sideways"] :is(input, textarea):is(.font-custom-script, .font-custom-script-mono) {
+  font-family: inherit;
+}
+
+html[data-script-direction^="vertical-rl"] :is(span, a, em, strong, b, i, label):is(.font-custom-script, .font-custom-script-mono) {
   display: inline-block;
   vertical-align: top;
 }
