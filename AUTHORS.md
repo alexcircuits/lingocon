@@ -10,6 +10,7 @@ here; open a pull request adding yourself if you contributed and are missing.
 ## Code contributors
 
 - **Nikolay Ivankov** ([@KolyaIvankov](https://github.com/KolyaIvankov)) — X-SAMPA → IPA converter (#64, PR #66)
+- **Sven** ([@SvenVdv](https://github.com/SvenVdv)) — mobile app API and native Android app sign-in
 
 ## Also thanks to
 
