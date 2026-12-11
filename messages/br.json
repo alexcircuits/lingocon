@@ -1558,7 +1558,7 @@
     "previewBadge": "Rakwel"
   },
   "donate": {
-    "metaTitle": "Skoazellañ LingoCon | Reiñ",
+    "metaTitle": "Reiñ",
     "metaDescription": "Skoazellañ an diorren open-source eus LingoCon dre OpenCollective.",
     "eyebrow": "Skoazellañ hor pal",
     "headline": "Sikourit ac'hanomp da zerc'hel <brand>LingoCon</brand> digoust & digor",
@@ -1574,7 +1574,7 @@
     "ocCta": "Reiñ dre OpenCollective"
   },
   "contact": {
-    "metaTitle": "Darempred | LingoCon",
+    "metaTitle": "Darempred",
     "metaDescription": "Treiñ da gaout skipailh LingoCon evit skor, evezhiadennoù pe goulennoù.",
     "eyebrow": "Deuit e darempred",
     "headline": "Plijout a rafe deomp klevet ac'hanoc'h",
@@ -1594,7 +1594,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Deskiñ — LingoCon",
+      "metaTitle": "Deskiñ",
       "metaDescription": "Deskiñ yezhoù savet gant koursoù savet gant ar gumuniezh, adkreskiñ esaouet, XP ha roudoù.",
       "myLearningEyebrow": "Ma deskiñ",
       "learnEyebrow": "Deskiñ",

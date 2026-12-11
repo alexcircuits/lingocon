@@ -1558,7 +1558,7 @@
     "previewBadge": "Preview"
   },
   "donate": {
-    "metaTitle": "Support LingoCon | Donate",
+    "metaTitle": "Donate",
     "metaDescription": "Support the open-source development of LingoCon through OpenCollective.",
     "eyebrow": "Support Our Mission",
     "headline": "Help us keep <brand>LingoCon</brand> free & open",
@@ -1574,7 +1574,7 @@
     "ocCta": "Donate via OpenCollective"
   },
   "contact": {
-    "metaTitle": "Contact Us | LingoCon",
+    "metaTitle": "Contact Us",
     "metaDescription": "Get in touch with the LingoCon team for support, feedback, or inquiries.",
     "eyebrow": "Get in Touch",
     "headline": "We'd love to hear from you",
@@ -1594,7 +1594,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Learn — LingoCon",
+      "metaTitle": "Learn",
       "metaDescription": "Learn constructed languages with community-built courses, spaced repetition, XP, and streaks.",
       "myLearningEyebrow": "My Learning",
       "learnEyebrow": "Learn",

@@ -1558,7 +1558,7 @@
     "previewBadge": "Перегляд"
   },
   "donate": {
-    "metaTitle": "Підтримка LingoCon | Пожертва",
+    "metaTitle": "Пожертва",
     "metaDescription": "Підтримайте розвиток LingoCon з відкритим вихідним кодом через OpenCollective.",
     "eyebrow": "Підтримайте нашу місію",
     "headline": "Допоможіть зберегти <brand>LingoCon</brand> безкоштовним і відкритим",
@@ -1574,7 +1574,7 @@
     "ocCta": "Підтримати через OpenCollective"
   },
   "contact": {
-    "metaTitle": "Контакти | LingoCon",
+    "metaTitle": "Контакти",
     "metaDescription": "Зв'яжіться з командою LingoCon щодо підтримки, відгуків або співпраці.",
     "eyebrow": "Зв'язатися з нами",
     "headline": "Будемо раді вашому повідомленню",
@@ -1594,7 +1594,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Навчання — LingoCon",
+      "metaTitle": "Навчання",
       "metaDescription": "Вчіть штучні мови за курсами спільноти — з інтервальним повторенням, очками досвіду та серіями.",
       "myLearningEyebrow": "Моє навчання",
       "learnEyebrow": "Навчання",

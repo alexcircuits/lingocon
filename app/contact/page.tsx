@@ -1,4 +1,5 @@
 import { Badge } from "@/components/ui/badge"
+import { getSiteUrl } from "@/lib/seo"
 import { Button } from "@/components/ui/button"
 import { HeroBackground } from "@/components/hero-background"
 import { Navbar } from "@/components/navbar"
@@ -13,6 +14,7 @@ export async function generateMetadata() {
     return {
         title: t("metaTitle"),
         description: t("metaDescription"),
+        alternates: { canonical: `${getSiteUrl()}/contact` },
     }
 }
 
