@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Github, Heart } from "lucide-react"
 import { LogoMark } from "@/components/brand/logo-mark"
 import { useTranslations } from "next-intl"
+import { TOOLS_WE_USE } from "@/lib/tools-we-use"
 
 const DiscordIcon = ({ className }: { className?: string }) => (
     <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor" className={className}>
@@ -11,6 +12,7 @@ const DiscordIcon = ({ className }: { className?: string }) => (
 
 export function Footer() {
     const t = useTranslations("footer");
+    const tTools = useTranslations("toolsWeUse");
 
     const productLinks = [
         { name: t("dashboard"), href: "/dashboard" },
@@ -27,6 +29,7 @@ export function Footer() {
     ]
 
     const legalLinks = [
+        { name: t("about"), href: "/about" },
         { name: t("contact"), href: "/contact" },
         { name: t("donate"), href: "/donate" },
         { name: t("cookies"), href: "/cookies" },
@@ -44,7 +47,7 @@ export function Footer() {
 
             <div className="container mx-auto px-4 py-16 relative z-10">
                 {/* Main footer grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
                     {/* Brand Column */}
                     <div className="lg:col-span-1">
                         <div className="flex items-center gap-2 mb-4">
@@ -130,6 +133,26 @@ export function Footer() {
                                 </Link>
                             ))}
                         </nav>
+                    </div>
+
+                    {/* Tools we use. Site-wide, so rel="nofollow": see lib/tools-we-use.ts */}
+                    <div>
+                        <h4 className="text-xs font-semibold uppercase tracking-[0.2em] text-background/40 mb-4">{t("toolsWeUse")}</h4>
+                        <ul className="flex flex-col gap-2.5">
+                            {TOOLS_WE_USE.map(tool => (
+                                <li key={tool.id} className="text-sm leading-snug">
+                                    <a
+                                        href={tool.url}
+                                        target="_blank"
+                                        rel="nofollow noopener"
+                                        className="text-background/60 hover:text-background transition-colors"
+                                    >
+                                        {tool.name}
+                                    </a>
+                                    <span className="block text-xs text-background/60">{tTools(`${tool.id}.short`)}</span>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
                 </div>
 

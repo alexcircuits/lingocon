@@ -196,7 +196,9 @@
     "github": "GitHub",
     "search": "Klask",
     "openCollective": "OpenCollective",
-    "cookies": "Toupinoù ha stadegoù"
+    "cookies": "Toupinoù ha stadegoù",
+    "toolsWeUse": "Hon ostilhoù",
+    "about": "Diwar-benn LingoCon"
   },
   "cookies": {
     "notice": {
@@ -1662,5 +1664,37 @@
       "outOfHeartsHint": "Na vezit ket nec'het — ar pleustriñ a ra ar vestroni.",
       "tryAgain": "Klaskit en-dro"
     }
+  },
+  "toolsWeUse": {
+    "flokzy": {
+      "short": "Merañ raktresoù",
+      "long": "E Flokzy, un ostilh merañ raktresoù evit skipailhoù bihan, e steuñvomp hag e heuliomp al labour war LingoCon — beugoù, arc'hweladurioù ha handelvoù."
+    },
+    "codesea": {
+      "short": "Herberc'hiañ Git",
+      "long": "Kod LingoCon a zo war CodeSea, un herberc'hiañ Git savet war Forgejo. Ar c'hraouiadur digor a zo foran war GitHub ivez."
+    },
+    "noirid": {
+      "short": "Kevreañ",
+      "long": "Noir ID a zo ur gont hepken evit arloadoù NoirSystems. LingoCon a implij anezhañ evit kevreañ."
+    }
+  },
+  "about": {
+    "metaTitle": "Diwar-benn — piv a sav anezhañ hag hon ostilhoù",
+    "metaDescription": "LingoCon a zo ur savenn digoust ha digor evit krouiñ, teuliañ ha deskiñ yezhoù savet. Piv a sav anezhañ, penaos eo arc'hantaouet, hon ostilhoù.",
+    "breadcrumbHome": "Degemer",
+    "eyebrow": "Diwar-benn",
+    "title": "Diwar-benn LingoCon",
+    "intro": "LingoCon a zo ur savenn web digoust ha mammenn digor evit krouiñ, teuliañ, rannañ ha deskiñ yezhoù savet (conlangs).",
+    "whoTitle": "Piv a sav anezhañ",
+    "who": "Krouet eo bet LingoCon gant Alexander Chepkov (alexcircuits), un diorroer eus Kyiv, en Ukraina. Savet eo dre zigor, gant skoazell kumuniezh ar yezhoù savet.",
+    "fundingTitle": "Penaos eo arc'hantaouet",
+    "funding": "LingoCon a zo digoust ha hep bruderezh. Skoazellet eo gant roadoù dre <link>OpenCollective</link>.",
+    "openTitle": "Mammenn digor",
+    "open": "Ar c'hod a zo digor war <github>GitHub</github>. Degemeret mat eo pep kenlabour — sellit ouzh <contribute>penaos kemer perzh</contribute>.",
+    "toolsTitle": "Hon ostilhoù",
+    "toolsIntro": "LingoCon a zo ur raktres bihan. Setu an ostilhoù a implijomp d'e steuñviñ, d'e sevel ha d'e lakaat da vont en-dro :",
+    "contactTitle": "Darempred",
+    "contact": "Goulennoù pe mennozhioù ? <link>Skrivit deomp</link>."
   }
 }
