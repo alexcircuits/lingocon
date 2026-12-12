@@ -59,7 +59,7 @@ export default async function ContactPage() {
                             <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6 text-primary group-hover:scale-110 transition-transform">
                                 <Mail className="w-6 h-6" />
                             </div>
-                            <h3 className="text-xl font-semibold mb-2">{t("supportTitle")}</h3>
+                            <h2 className="text-xl font-semibold mb-2">{t("supportTitle")}</h2>
                             <p className="text-muted-foreground mb-6 text-sm">
                                 {t("supportDesc")}
                             </p>
@@ -75,7 +75,7 @@ export default async function ContactPage() {
                             <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-6 text-primary group-hover:scale-110 transition-transform">
                                 <MessageSquare className="w-6 h-6" />
                             </div>
-                            <h3 className="text-xl font-semibold mb-2">{t("generalTitle")}</h3>
+                            <h2 className="text-xl font-semibold mb-2">{t("generalTitle")}</h2>
                             <p className="text-muted-foreground mb-6 text-sm">
                                 {t("generalDesc")}
                             </p>
