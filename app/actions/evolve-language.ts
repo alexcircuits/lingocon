@@ -95,6 +95,7 @@ export async function evolveLanguage(input: EvolveLanguageInput) {
           fontUrl: parent.fontUrl,
           fontFamily: parent.fontFamily,
           fontScale: parent.fontScale,
+          scriptDirection: parent.scriptDirection,
           allowsDiacritics: parent.allowsDiacritics,
           category: parent.category,
           metadata: buildChildMetadata(parent.metadata),

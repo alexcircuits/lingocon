@@ -196,7 +196,9 @@
     "github": "GitHub",
     "search": "Поиск",
     "openCollective": "OpenCollective",
-    "cookies": "Cookie и статистика"
+    "cookies": "Cookie и статистика",
+    "toolsWeUse": "Наши инструменты",
+    "about": "О LingoCon"
   },
   "cookies": {
     "notice": {
@@ -752,6 +754,12 @@
       "fontFamilyPlaceholder": "напр. MyConlangScript",
       "fontScaleLabel": "Масштаб шрифта ({scale}×)",
       "fontScaleHint": "Измените, если шрифт слишком мелкий или крупный",
+      "scriptDirectionLabel": "Направление письма",
+      "scriptDirectionHint": "Как идёт текст в собственном шрифте",
+      "scriptDirection_ltr": "Слева направо",
+      "scriptDirection_rtl": "Справа налево",
+      "scriptDirection_vertical_rl": "Вертикально (прямые глифы)",
+      "scriptDirection_vertical_rl_sideways": "Вертикально (повёрнутый шрифт)",
       "fontPreviewLabel": "Предпросмотр",
       "fontPreviewSample": "Съешь же ещё этих мягких французских булок да выпей чаю.",
       "fontPreviewCaption": "Поле предпросмотра с масштабом {scale}×",
@@ -845,7 +853,7 @@
       "savingPhonology": "Сохранение...",
       "saveSuccess": "Настройки фонологии сохранены",
       "saveError": "Не удалось сохранить",
-      "unrecognizedSymbol": "Этот знак не распознан в таблице ни как согласный, ни как гласный",
+      "unrecognizedSymbol": "Таблица не знает «{symbol}». Добавляйте по одному звуку: базовую букву и, если нужно, диакритики.",
       "remove": "Удалить",
       "composeHintVowel": "Нажмите базовый гласный, затем диакритики, затем «Добавить»",
       "composeHintConsonant": "Нажмите базовый согласный, затем диакритики, затем «Добавить»",
@@ -1558,7 +1566,7 @@
     "previewBadge": "Предпросмотр"
   },
   "donate": {
-    "metaTitle": "Поддержка LingoCon | Пожертвование",
+    "metaTitle": "Пожертвование",
     "metaDescription": "Поддержите развитие LingoCon с открытым исходным кодом через OpenCollective.",
     "eyebrow": "Поддержите нашу миссию",
     "headline": "Помогите сохранить <brand>LingoCon</brand> бесплатным и открытым",
@@ -1574,7 +1582,7 @@
     "ocCta": "Поддержать через OpenCollective"
   },
   "contact": {
-    "metaTitle": "Контакты | LingoCon",
+    "metaTitle": "Контакты",
     "metaDescription": "Свяжитесь с командой LingoCon по вопросам поддержки, отзывов или сотрудничества.",
     "eyebrow": "Связаться с нами",
     "headline": "Будем рады вашему сообщению",
@@ -1594,7 +1602,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Обучение — LingoCon",
+      "metaTitle": "Обучение",
       "metaDescription": "Учите искусственные языки по курсам сообщества — с интервальным повторением, очками опыта и сериями.",
       "myLearningEyebrow": "Моё обучение",
       "learnEyebrow": "Обучение",
@@ -1662,5 +1670,37 @@
       "outOfHeartsHint": "Не переживайте — тренировка ведёт к совершенству.",
       "tryAgain": "Повторить попытку"
     }
+  },
+  "toolsWeUse": {
+    "flokzy": {
+      "short": "Управление проектами",
+      "long": "Мы планируем и отслеживаем работу над LingoCon — ошибки, функции и релизы — во Flokzy, системе управления проектами для небольших команд."
+    },
+    "codesea": {
+      "short": "Git-хостинг",
+      "long": "Код LingoCon хранится на CodeSea — git-хостинге на основе Forgejo. Открытый репозиторий также доступен на GitHub."
+    },
+    "noirid": {
+      "short": "Вход",
+      "long": "Noir ID — одна учётная запись для приложений NoirSystems. LingoCon использует её для входа."
+    }
+  },
+  "about": {
+    "metaTitle": "О проекте — кто его делает и наши инструменты",
+    "metaDescription": "LingoCon — бесплатная платформа с открытым кодом для создания, документирования и изучения искусственных языков. Кто её делает, как она живёт, чем мы пользуемся.",
+    "breadcrumbHome": "Главная",
+    "eyebrow": "О проекте",
+    "title": "О LingoCon",
+    "intro": "LingoCon — бесплатная веб-платформа с открытым кодом для создания, документирования, публикации и изучения искусственных языков (конлангов).",
+    "whoTitle": "Кто его делает",
+    "who": "LingoCon создал Александр Чепков (alexcircuits), разработчик из Киева. Проект развивается открыто, вместе с сообществом создателей языков.",
+    "fundingTitle": "Как он финансируется",
+    "funding": "LingoCon бесплатный и без рекламы. Его поддерживают пожертвования через <link>OpenCollective</link>.",
+    "openTitle": "Открытый код",
+    "open": "Код открыт на <github>GitHub</github>. Любой вклад приветствуется — смотрите, <contribute>как поучаствовать</contribute>.",
+    "toolsTitle": "Наши инструменты",
+    "toolsIntro": "LingoCon — небольшой проект. Вот инструменты, которыми мы его планируем, строим и запускаем:",
+    "contactTitle": "Контакты",
+    "contact": "Есть вопросы или идеи? <link>Напишите нам</link>."
   }
 }

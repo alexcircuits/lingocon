@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { getSiteUrl } from "@/lib/seo"
 import { getFormatter, getTranslations } from "next-intl/server"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
@@ -13,6 +14,7 @@ export async function generateMetadata() {
     return {
         title: t("metaTitle"),
         description: t("metaDescription"),
+        alternates: { canonical: `${getSiteUrl()}/cookies` },
     }
 }
 

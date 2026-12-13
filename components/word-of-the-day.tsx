@@ -27,6 +27,7 @@ export async function WordOfTheDay() {
                 fontUrl={language.fontUrl}
                 fontFamily={language.fontFamily}
                 fontScale={language.fontScale}
+                scriptDirection={language.scriptDirection}
             />
             {/* Header */}
             <div className="flex items-center gap-2 mb-4">

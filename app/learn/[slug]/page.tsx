@@ -14,8 +14,38 @@ import {
 import { xpToNextLevel } from "@/lib/fsrs"
 import { enrollInLanguage } from "@/app/actions/learn"
 import { EnrollButton } from "./enroll-button"
+import type { Metadata } from "next"
+import { getSiteUrl } from "@/lib/seo"
 
 export const dynamic = "force-dynamic"
+
+// Each public course page gets its own title, description and canonical. Without
+// this it inherited the site-wide title and (until the root layout stopped setting
+// one) a canonical pointing at the home page, so Google folded these pages away.
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>
+}): Promise<Metadata> {
+  const { slug } = await params
+  const language = await prisma.language.findUnique({
+    where: { slug },
+    select: { name: true, slug: true, description: true, visibility: true },
+  })
+  if (!language || language.visibility === "PRIVATE") return { title: "Learn" }
+  const url = `${getSiteUrl()}/learn/${language.slug}`
+  const title = `Learn ${language.name} — Constructed Language Course`
+  const summary = language.description?.replace(/\s+/g, " ").trim()
+  const description = summary
+    ? `Learn ${language.name}, a constructed language on LingoCon: ${summary}`.slice(0, 160)
+    : `Learn ${language.name}, a constructed language on LingoCon, with community-built lessons, spaced-repetition review, XP and streaks.`
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { title: `${title} | LingoCon`, description, url, type: "website" },
+  }
+}
 
 async function getLanguageLearnData(slug: string, userId: string | null) {
   const language = await prisma.language.findUnique({

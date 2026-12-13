@@ -32,8 +32,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         })),
         { url: `${siteUrl}/donate`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
         { url: `${siteUrl}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.4 },
-        { url: `${siteUrl}/login`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
+        { url: `${siteUrl}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+        { url: `${siteUrl}/cookies`, lastModified: now, changeFrequency: "yearly", priority: 0.2 },
         { url: `${siteUrl}/register`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
+        // /login is noindex, so it stays out of the sitemap (a noindex URL in a
+        // sitemap is reported as an error in Search Console).
     ];
 
     // ---- Dynamic, DB-backed entries -------------------------------------------

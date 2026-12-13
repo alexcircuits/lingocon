@@ -17,6 +17,7 @@ export interface WordOfTheDay {
         fontUrl: string | null
         fontFamily: string | null
         fontScale: number
+        scriptDirection: string
         scriptSymbols: {
             symbol: string
             latin: string | null
@@ -39,6 +40,7 @@ const entrySelect = {
             fontUrl: true,
             fontFamily: true,
             fontScale: true,
+            scriptDirection: true,
             scriptSymbols: {
                 select: { symbol: true, latin: true },
             },

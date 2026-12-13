@@ -20,6 +20,7 @@ async function getLanguage(slug: string, userId: string | null) {
       fontUrl: true,
       fontFamily: true,
       fontScale: true,
+      scriptDirection: true,
     },
   })
 
@@ -79,7 +80,7 @@ export default async function PublicLangLayout({
       user={user}
       isDevMode={isDevMode}
     >
-      <FontLoader fontUrl={language.fontUrl} fontFamily={language.fontFamily} fontScale={language.fontScale} />
+      <FontLoader fontUrl={language.fontUrl} fontFamily={language.fontFamily} fontScale={language.fontScale} scriptDirection={language.scriptDirection} />
       {children}
     </PublicLayout>
   )

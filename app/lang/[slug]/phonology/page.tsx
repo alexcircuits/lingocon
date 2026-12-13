@@ -64,7 +64,7 @@ export default async function PublicPhonologyPage({
     return (
         <div className="space-y-6">
             <div>
-                <h2 className="text-3xl font-bold tracking-tight">Phonology</h2>
+                <h1 className="text-3xl font-bold tracking-tight">Phonology</h1>
                 <p className="mt-2 text-muted-foreground">
                     Sound inventory and phonological rules
                 </p>

@@ -8,6 +8,7 @@
 /** Every page route of the app (each page.tsx under app/, route groups removed). A test keeps it in sync. */
 export const PAGE_ROUTES = [
   "/",
+  "/about",
   "/admin",
   "/admin/analytics",
   "/admin/audit",
