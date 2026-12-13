@@ -16,9 +16,23 @@ export const dynamic = "force-dynamic"
  * out); the Origin check below is a second line of defence. Answers with a 303 to the app's deep
  * link carrying a short-lived authorization code.
  */
-export async function POST(request: NextRequest) {
+// Behind nginx, `request.nextUrl.origin` is the loopback address Next listens on
+// (http://127.0.0.1:3000), never the public one, so compare against the Host header the
+// browser sent instead (same approach as /api/stats).
+function isCrossSite(request: NextRequest): boolean {
+  const fetchSite = request.headers.get("sec-fetch-site")
+  if (fetchSite) return fetchSite !== "same-origin"
   const origin = request.headers.get("origin")
-  if (origin && origin !== request.nextUrl.origin) {
+  if (!origin) return false
+  try {
+    return new URL(origin).host !== request.headers.get("host")
+  } catch {
+    return true
+  }
+}
+
+export async function POST(request: NextRequest) {
+  if (isCrossSite(request)) {
     return NextResponse.json({ error: "Forbidden" }, { status: 403 })
   }
 

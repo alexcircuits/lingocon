@@ -1,6 +1,6 @@
 /**
- * Shared plumbing for the mobile app API (`/api/mobile/v1/*`): bearer-token auth (the same
- * ExtensionTokens the browser extension uses) and mapping of service errors to HTTP statuses.
+ * Shared plumbing for the mobile app API (`/api/mobile/v1/*`): bearer-token auth (ExtensionTokens
+ * of kind "mobile" only; the browser extension's tokens stay read-only) and mapping of service errors to HTTP statuses.
  * Writes go through the same services as the studio's Server Actions, so validation and
  * permission checks are identical.
  */
@@ -23,7 +23,7 @@ export class HttpError extends Error {
 export function mobileRoute<P = Record<string, never>>(handler: Handler<P>) {
   return async (request: NextRequest, context: RouteContext<P>) => {
     const raw = extractBearer(request.headers.get("Authorization"))
-    const userId = raw ? await validateExtensionToken(raw) : null
+    const userId = raw ? await validateExtensionToken(raw, "mobile") : null
     if (!userId) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }

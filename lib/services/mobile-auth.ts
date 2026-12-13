@@ -6,7 +6,8 @@
  *    email) and confirms access.
  * 2. The site redirects to the app's redirect URI with a short-lived authorization code.
  * 3. The app exchanges the code plus its secret `code_verifier` at `POST /api/mobile/token` for a
- *    bearer token (an ExtensionToken, so it is listed and revocable in Settings → Extension).
+ *    bearer token (an ExtensionToken of kind "mobile", so it is listed and revocable in
+ *    Settings → Extension). Each code can be exchanged once.
  *
  * The authorization code is stateless: an HMAC-signed payload (user id, code challenge, expiry).
  * Only the app that started the flow knows the verifier, so a code intercepted by another app
@@ -77,6 +78,15 @@ export function createAuthorizationCode(userId: string, codeChallenge: string, n
 
 /** Verifies a code and its PKCE verifier. Returns the user id, or null when anything is off. */
 export function verifyAuthorizationCode(code: string, codeVerifier: string, now = Date.now()): string | null {
+  return readAuthorizationCode(code, codeVerifier, now)?.userId ?? null
+}
+
+/** Like verifyAuthorizationCode, but also returns the code's nonce (used to make it single-use). */
+export function readAuthorizationCode(
+  code: string,
+  codeVerifier: string,
+  now = Date.now()
+): { userId: string; nonce: string } | null {
   if (typeof code !== "string" || typeof codeVerifier !== "string") return null
   if (!VERIFIER_PATTERN.test(codeVerifier)) return null
 
@@ -94,14 +104,14 @@ export function verifyAuthorizationCode(code: string, codeVerifier: string, now 
   } catch {
     return null
   }
-  if (typeof payload?.uid !== "string" || typeof payload.cc !== "string") return null
+  if (typeof payload?.uid !== "string" || typeof payload.cc !== "string" || typeof payload.n !== "string") return null
   if (typeof payload.exp !== "number" || payload.exp < now) return null
 
   const challenge = Buffer.from(s256(codeVerifier))
   const stored = Buffer.from(payload.cc)
   if (challenge.length !== stored.length || !timingSafeEqual(challenge, stored)) return null
 
-  return payload.uid
+  return { userId: payload.uid, nonce: payload.n }
 }
 
 /** Exchanges a verified code for a bearer token named after the device. */
@@ -110,11 +120,19 @@ export async function exchangeAuthorizationCode(
   codeVerifier: string,
   deviceName?: string
 ): Promise<{ token: string; expiresAt: Date; userId: string } | null> {
-  const userId = verifyAuthorizationCode(code, codeVerifier)
-  if (!userId) return null
+  const verified = readAuthorizationCode(code, codeVerifier)
+  if (!verified) return null
+  const { userId, nonce } = verified
   const name = `Android app${deviceName ? ` · ${deviceName.slice(0, 60)}` : ""}`
-  const { rawToken, expiresAt } = await issueExtensionToken(userId, name)
-  return { token: rawToken, expiresAt, userId }
+  try {
+    // codeNonce is unique, so a second exchange of the same code fails here (RFC 6749 §4.1.2:
+    // authorization codes are single-use).
+    const { rawToken, expiresAt } = await issueExtensionToken(userId, name, { kind: "mobile", codeNonce: nonce })
+    return { token: rawToken, expiresAt, userId }
+  } catch (error) {
+    if ((error as { code?: string })?.code === "P2002") return null
+    throw error
+  }
 }
 
 /** Revokes just the presented token (sign-out on one device leaves the others signed in). */
