@@ -1042,6 +1042,8 @@ model ExtensionToken {
   userId      String
   tokenHash   String    @unique  // SHA-256(rawToken) — raw token is never stored
   name        String?            // e.g. "Chrome on MacBook"
+  kind        String    @default("extension") // "extension" (read-only /api/ext) | "mobile" (/api/mobile/v1, read-write)
+  codeNonce   String?   @unique  // mobile: nonce of the authorization code it was exchanged for (one token per code)
   lastUsedAt  DateTime?
   expiresAt   DateTime
   revokedAt   DateTime?

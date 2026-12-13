@@ -6,6 +6,7 @@ import { LogoMark } from "@/components/brand/logo-mark"
 import Link from "next/link"
 import { Navbar } from "@/components/navbar"
 import { LoginForm } from "./components/login-form"
+import { toSafeCallbackUrl } from "@/lib/utils/safe-callback-url"
 import { getTranslations } from "next-intl/server"
 
 export const metadata: Metadata = {
@@ -17,7 +18,13 @@ export const metadata: Metadata = {
   },
 }
 
-export default async function LoginPage() {
+export default async function LoginPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ callbackUrl?: string | string[] }>
+}) {
+  const { callbackUrl } = await searchParams
+  const safeCallbackUrl = toSafeCallbackUrl(Array.isArray(callbackUrl) ? callbackUrl[0] : callbackUrl)
   const t = await getTranslations("auth");
   const tCommon = await getTranslations("common");
   return (
@@ -42,7 +49,7 @@ export default async function LoginPage() {
 
           <Card className="border-border/60 shadow-lg bg-card/80 backdrop-blur-sm">
             <CardContent className="pt-6">
-              <LoginForm />
+              <LoginForm callbackUrl={safeCallbackUrl} />
 
               <div className="mt-6 text-center text-sm">
                 <span className="text-muted-foreground">{t("noAccount")} </span>

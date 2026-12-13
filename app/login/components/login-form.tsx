@@ -18,7 +18,7 @@ const GoogleIcon = () => (
     </svg>
 )
 
-export function LoginForm() {
+export function LoginForm({ callbackUrl = "/dashboard" }: { callbackUrl?: string }) {
     const t = useTranslations("auth")
     const [isLoading, setIsLoading] = useState(false)
     const [email, setEmail] = useState("")
@@ -45,7 +45,7 @@ export function LoginForm() {
                 }
             } else {
                 toast.success(t("loggedIn"))
-                router.push("/dashboard")
+                router.push(callbackUrl)
                 router.refresh()
             }
         } catch (error) {
@@ -57,7 +57,7 @@ export function LoginForm() {
 
     const handleSocialLogin = (provider: "github" | "google") => {
         setIsLoading(true)
-        signIn(provider, { callbackUrl: "/dashboard" })
+        signIn(provider, { callbackUrl })
     }
 
     return (

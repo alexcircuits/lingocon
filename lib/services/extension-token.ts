@@ -17,9 +17,12 @@ function expiresAt(): Date {
  * Issue a new extension token for a user.
  * Returns the raw token (shown once) and its expiry.
  */
+export type TokenKind = "extension" | "mobile"
+
 export async function issueExtensionToken(
   userId: string,
-  name?: string
+  name?: string,
+  options: { kind?: TokenKind; codeNonce?: string } = {}
 ): Promise<{ rawToken: string; expiresAt: Date }> {
   const raw = randomBytes(32).toString("hex")
   const expiry = expiresAt()
@@ -29,6 +32,8 @@ export async function issueExtensionToken(
       userId,
       tokenHash: hashToken(raw),
       name: name ?? null,
+      kind: options.kind ?? "extension",
+      codeNonce: options.codeNonce ?? null,
       expiresAt: expiry,
     },
   })
@@ -38,9 +43,10 @@ export async function issueExtensionToken(
 
 /**
  * Validate a raw Bearer token. Returns the userId on success, null otherwise.
- * Updates lastUsedAt on valid use.
+ * Updates lastUsedAt on valid use. Pass `kind` to accept only tokens of that kind: the
+ * read-write mobile API must not accept the browser extension's read-only tokens.
  */
-export async function validateExtensionToken(raw: string): Promise<string | null> {
+export async function validateExtensionToken(raw: string, kind?: TokenKind): Promise<string | null> {
   if (!raw) return null
 
   const hash = hashToken(raw)
@@ -53,11 +59,13 @@ export async function validateExtensionToken(raw: string): Promise<string | null
       userId: true,
       revokedAt: true,
       expiresAt: true,
+      kind: true,
       user: { select: { isSuspended: true } },
     },
   })
 
   if (!token) return null
+  if (kind && token.kind !== kind) return null
   if (token.revokedAt !== null) return null
   if (token.expiresAt < now) return null
   if (token.user.isSuspended) return null
