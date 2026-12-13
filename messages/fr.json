@@ -196,7 +196,9 @@
     "github": "GitHub",
     "search": "Rechercher",
     "openCollective": "OpenCollective",
-    "cookies": "Cookies et statistiques"
+    "cookies": "Cookies et statistiques",
+    "toolsWeUse": "Nos outils",
+    "about": "À propos de LingoCon"
   },
   "cookies": {
     "notice": {
@@ -1564,7 +1566,7 @@
     "previewBadge": "Aperçu"
   },
   "donate": {
-    "metaTitle": "Soutenir LingoCon | Faire un don",
+    "metaTitle": "Faire un don",
     "metaDescription": "Soutenez le développement open source de LingoCon via OpenCollective.",
     "eyebrow": "Soutenez notre mission",
     "headline": "Aidez-nous à garder <brand>LingoCon</brand> gratuit & ouvert",
@@ -1580,7 +1582,7 @@
     "ocCta": "Faire un don via OpenCollective"
   },
   "contact": {
-    "metaTitle": "Nous contacter | LingoCon",
+    "metaTitle": "Nous contacter",
     "metaDescription": "Contactez l'équipe LingoCon pour de l'aide, des retours ou des questions.",
     "eyebrow": "Entrer en contact",
     "headline": "Nous serions ravis de vous lire",
@@ -1600,7 +1602,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Apprendre — LingoCon",
+      "metaTitle": "Apprendre",
       "metaDescription": "Apprenez des langues construites avec des cours créés par la communauté, la répétition espacée, des XP et des séries.",
       "myLearningEyebrow": "Mon apprentissage",
       "learnEyebrow": "Apprendre",
@@ -1668,5 +1670,37 @@
       "outOfHeartsHint": "Pas d'inquiétude — c'est en forgeant qu'on devient forgeron.",
       "tryAgain": "Réessayer"
     }
+  },
+  "toolsWeUse": {
+    "flokzy": {
+      "short": "Gestion de projet",
+      "long": "Nous planifions et suivons le travail sur LingoCon — bugs, fonctionnalités et versions — dans Flokzy, un outil de gestion de projet pour petites équipes."
+    },
+    "codesea": {
+      "short": "Hébergement Git",
+      "long": "Le code de LingoCon est hébergé sur CodeSea, un hébergement Git basé sur Forgejo. Le dépôt open source est aussi public sur GitHub."
+    },
+    "noirid": {
+      "short": "Connexion",
+      "long": "Noir ID est un compte unique pour les applications de NoirSystems. LingoCon l'utilise pour la connexion."
+    }
+  },
+  "about": {
+    "metaTitle": "À propos — qui le construit et nos outils",
+    "metaDescription": "LingoCon est une plateforme libre et gratuite pour créer, documenter et apprendre des langues construites. Qui la construit, son financement, nos outils.",
+    "breadcrumbHome": "Accueil",
+    "eyebrow": "À propos",
+    "title": "À propos de LingoCon",
+    "intro": "LingoCon est une plateforme web libre et gratuite pour créer, documenter, partager et apprendre des langues construites (idéolangues).",
+    "whoTitle": "Qui le construit",
+    "who": "LingoCon a été créé par Alexander Chepkov (alexcircuits), développeur à Kyiv, en Ukraine. Il est développé ouvertement, avec des contributions de la communauté des idéolinguistes.",
+    "fundingTitle": "Financement",
+    "funding": "LingoCon est gratuit et sans publicité. Il est financé par des dons via <link>OpenCollective</link>.",
+    "openTitle": "Open source",
+    "open": "Le code est open source sur <github>GitHub</github>. Toute contribution est la bienvenue — voir <contribute>comment contribuer</contribute>.",
+    "toolsTitle": "Nos outils",
+    "toolsIntro": "LingoCon est un petit projet. Voici les outils avec lesquels nous le planifions, le construisons et le faisons tourner :",
+    "contactTitle": "Contact",
+    "contact": "Des questions ou des idées ? <link>Contactez-nous</link>."
   }
 }

@@ -196,7 +196,9 @@
     "github": "GitHub",
     "search": "Search",
     "openCollective": "OpenCollective",
-    "cookies": "Cookies & statistics"
+    "cookies": "Cookies & statistics",
+    "toolsWeUse": "Tools we use",
+    "about": "About LingoCon"
   },
   "cookies": {
     "notice": {
@@ -1564,7 +1566,7 @@
     "previewBadge": "Preview"
   },
   "donate": {
-    "metaTitle": "Support LingoCon | Donate",
+    "metaTitle": "Donate",
     "metaDescription": "Support the open-source development of LingoCon through OpenCollective.",
     "eyebrow": "Support Our Mission",
     "headline": "Help us keep <brand>LingoCon</brand> free & open",
@@ -1580,7 +1582,7 @@
     "ocCta": "Donate via OpenCollective"
   },
   "contact": {
-    "metaTitle": "Contact Us | LingoCon",
+    "metaTitle": "Contact Us",
     "metaDescription": "Get in touch with the LingoCon team for support, feedback, or inquiries.",
     "eyebrow": "Get in Touch",
     "headline": "We'd love to hear from you",
@@ -1600,7 +1602,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Learn — LingoCon",
+      "metaTitle": "Learn",
       "metaDescription": "Learn constructed languages with community-built courses, spaced repetition, XP, and streaks.",
       "myLearningEyebrow": "My Learning",
       "learnEyebrow": "Learn",
@@ -1668,5 +1670,37 @@
       "outOfHeartsHint": "Don't worry — practice makes perfect.",
       "tryAgain": "Try Again"
     }
+  },
+  "toolsWeUse": {
+    "flokzy": {
+      "short": "Project management",
+      "long": "We plan and track LingoCon's work — bugs, features and releases — in Flokzy, project management for small teams."
+    },
+    "codesea": {
+      "short": "Git hosting",
+      "long": "We keep LingoCon's code on CodeSea, git hosting built on Forgejo. The open-source repository is also public on GitHub."
+    },
+    "noirid": {
+      "short": "Sign-in",
+      "long": "Noir ID is one account for apps made by NoirSystems. LingoCon uses it for sign-in."
+    }
+  },
+  "about": {
+    "metaTitle": "About — who builds it and the tools we use",
+    "metaDescription": "LingoCon is a free, open-source platform for creating, documenting and learning constructed languages. Who builds it, how it is funded and what we use.",
+    "breadcrumbHome": "Home",
+    "eyebrow": "About",
+    "title": "About LingoCon",
+    "intro": "LingoCon is a free, open-source web platform for creating, documenting, sharing and learning constructed languages (conlangs).",
+    "whoTitle": "Who builds it",
+    "who": "LingoCon was created by Alexander Chepkov (alexcircuits), a developer from Kyiv, Ukraine. It is built in the open, with contributions from the conlang community.",
+    "fundingTitle": "How it is funded",
+    "funding": "LingoCon is free to use and has no ads. It is supported by donations through <link>OpenCollective</link>.",
+    "openTitle": "Open source",
+    "open": "The code is open source on <github>GitHub</github>. Contributions of any size are welcome — see <contribute>how to contribute</contribute>.",
+    "toolsTitle": "Tools we use",
+    "toolsIntro": "LingoCon is a small project. These are the tools we plan, build and run it with:",
+    "contactTitle": "Contact",
+    "contact": "Questions or ideas? <link>Contact us</link>."
   }
 }
