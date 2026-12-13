@@ -8,7 +8,7 @@ import { getLearnableLanguages, countLearnableLanguages } from "@/lib/learn-cata
 import { LearnLanguageCard } from "../components/learn-language-card"
 
 export const metadata: Metadata = {
-  title: "Learn a Language — Course Catalog | LingoCon",
+  title: "Learn a Language — Course Catalog",
   description:
     "Browse constructed languages you can learn on LingoCon. Enroll in community-built courses with lessons, spaced-repetition review, XP, and streaks.",
   keywords: ["learn conlang", "conlang courses", "constructed language lessons", "learn a constructed language"],

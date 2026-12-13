@@ -196,7 +196,9 @@
     "github": "GitHub",
     "search": "Klask",
     "openCollective": "OpenCollective",
-    "cookies": "Toupinoù ha stadegoù"
+    "cookies": "Toupinoù ha stadegoù",
+    "toolsWeUse": "Hon ostilhoù",
+    "about": "Diwar-benn LingoCon"
   },
   "cookies": {
     "notice": {
@@ -752,6 +754,12 @@
       "fontFamilyPlaceholder": "d.s. MyConlangScript",
       "fontScaleLabel": "Skeul ar font ({scale}x)",
       "fontScaleHint": "Kemmit ma'z eo re vihan pe re vras ar font",
+      "scriptDirectionLabel": "Tu ar skrivañ",
+      "scriptDirectionHint": "Penaos e red an destenn er font personel",
+      "scriptDirection_ltr": "Eus an tu kleiz d'an tu dehou",
+      "scriptDirection_rtl": "Eus an tu dehou d'an tu kleiz",
+      "scriptDirection_vertical_rl": "A-serzh (arouezioù sonn)",
+      "scriptDirection_vertical_rl_sideways": "A-serzh (font a-ledan)",
       "fontPreviewLabel": "Rakweled",
       "fontPreviewSample": "The quick brown fox jumps over the lazy dog.",
       "fontPreviewCaption": "Takad rakweled a c'haller aozañ gant ur skeul a {scale}x",
@@ -845,7 +853,7 @@
       "savingPhonology": "Oc'h enrollañ...",
       "saveSuccess": "Arventennoù fonologiezh enrollet",
       "saveError": "C'hwitet war an enrollañ",
-      "unrecognizedSymbol": "N'eo ket anavezet an arouezenn-mañ evel ur gensonenn pe ur vogalenn en daolenn",
+      "unrecognizedSymbol": "N'anavez ket an daolenn « {symbol} ». Ouzhpennit ur son bep tro : ul lizherenn diazez, gant he diakritikoù mar bez.",
       "remove": "Dilemel",
       "composeHintVowel": "Pouezañ war ur vogalenn ziazez, neuze war ur sin diakritek, hag Ouzhpennañ",
       "composeHintConsonant": "Pouezañ war ur gensonenn ziazez, neuze war ur sin diakritek, hag Ouzhpennañ",
@@ -1558,7 +1566,7 @@
     "previewBadge": "Rakwel"
   },
   "donate": {
-    "metaTitle": "Skoazellañ LingoCon | Reiñ",
+    "metaTitle": "Reiñ",
     "metaDescription": "Skoazellañ an diorren open-source eus LingoCon dre OpenCollective.",
     "eyebrow": "Skoazellañ hor pal",
     "headline": "Sikourit ac'hanomp da zerc'hel <brand>LingoCon</brand> digoust & digor",
@@ -1574,7 +1582,7 @@
     "ocCta": "Reiñ dre OpenCollective"
   },
   "contact": {
-    "metaTitle": "Darempred | LingoCon",
+    "metaTitle": "Darempred",
     "metaDescription": "Treiñ da gaout skipailh LingoCon evit skor, evezhiadennoù pe goulennoù.",
     "eyebrow": "Deuit e darempred",
     "headline": "Plijout a rafe deomp klevet ac'hanoc'h",
@@ -1594,7 +1602,7 @@
   },
   "learn": {
     "dashboard": {
-      "metaTitle": "Deskiñ — LingoCon",
+      "metaTitle": "Deskiñ",
       "metaDescription": "Deskiñ yezhoù savet gant koursoù savet gant ar gumuniezh, adkreskiñ esaouet, XP ha roudoù.",
       "myLearningEyebrow": "Ma deskiñ",
       "learnEyebrow": "Deskiñ",
@@ -1662,5 +1670,37 @@
       "outOfHeartsHint": "Na vezit ket nec'het — ar pleustriñ a ra ar vestroni.",
       "tryAgain": "Klaskit en-dro"
     }
+  },
+  "toolsWeUse": {
+    "flokzy": {
+      "short": "Merañ raktresoù",
+      "long": "E Flokzy, un ostilh merañ raktresoù evit skipailhoù bihan, e steuñvomp hag e heuliomp al labour war LingoCon — beugoù, arc'hweladurioù ha handelvoù."
+    },
+    "codesea": {
+      "short": "Herberc'hiañ Git",
+      "long": "Kod LingoCon a zo war CodeSea, un herberc'hiañ Git savet war Forgejo. Ar c'hraouiadur digor a zo foran war GitHub ivez."
+    },
+    "noirid": {
+      "short": "Kevreañ",
+      "long": "Noir ID a zo ur gont hepken evit arloadoù NoirSystems. LingoCon a implij anezhañ evit kevreañ."
+    }
+  },
+  "about": {
+    "metaTitle": "Diwar-benn — piv a sav anezhañ hag hon ostilhoù",
+    "metaDescription": "LingoCon a zo ur savenn digoust ha digor evit krouiñ, teuliañ ha deskiñ yezhoù savet. Piv a sav anezhañ, penaos eo arc'hantaouet, hon ostilhoù.",
+    "breadcrumbHome": "Degemer",
+    "eyebrow": "Diwar-benn",
+    "title": "Diwar-benn LingoCon",
+    "intro": "LingoCon a zo ur savenn web digoust ha mammenn digor evit krouiñ, teuliañ, rannañ ha deskiñ yezhoù savet (conlangs).",
+    "whoTitle": "Piv a sav anezhañ",
+    "who": "Krouet eo bet LingoCon gant Alexander Chepkov (alexcircuits), un diorroer eus Kyiv, en Ukraina. Savet eo dre zigor, gant skoazell kumuniezh ar yezhoù savet.",
+    "fundingTitle": "Penaos eo arc'hantaouet",
+    "funding": "LingoCon a zo digoust ha hep bruderezh. Skoazellet eo gant roadoù dre <link>OpenCollective</link>.",
+    "openTitle": "Mammenn digor",
+    "open": "Ar c'hod a zo digor war <github>GitHub</github>. Degemeret mat eo pep kenlabour — sellit ouzh <contribute>penaos kemer perzh</contribute>.",
+    "toolsTitle": "Hon ostilhoù",
+    "toolsIntro": "LingoCon a zo ur raktres bihan. Setu an ostilhoù a implijomp d'e steuñviñ, d'e sevel ha d'e lakaat da vont en-dro :",
+    "contactTitle": "Darempred",
+    "contact": "Goulennoù pe mennozhioù ? <link>Skrivit deomp</link>."
   }
 }

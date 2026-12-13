@@ -97,7 +97,7 @@ export function Navbar({ user, isDevMode = false }: NavbarProps) {
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl">
       <div className="container mx-auto flex h-14 items-center justify-between px-4">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 group shrink-0">
+        <Link href="/" aria-label="LingoCon" className="flex items-center gap-2 group shrink-0">
           <LogoMark className="h-8 w-8 transition-transform group-hover:scale-105" />
           <span className="text-lg font-semibold tracking-tight hidden sm:block">LingoCon</span>
         </Link>

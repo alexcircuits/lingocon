@@ -60,6 +60,22 @@ describe("getPhonemeKind", () => {
         expect(getPhonemeKind("e̞")).toBe("vowel") // mid vowel key uses a combining mark
     })
 
+    it("classifies every base symbol the IPA keyboard offers (regression: ɧ, ɚ, clicks, implosives were 'unrecognized')", () => {
+        for (const s of ["ɧ", "ɓ", "ɗ", "ʄ", "ɠ", "ʛ", "ʘ", "ǀ", "ǃ", "ǂ", "ǁ", "ǃ˞"]) {
+            expect(getPhonemeKind(s), s).toBe("consonant")
+        }
+        for (const s of ["ɚ", "ɝ"]) {
+            expect(getPhonemeKind(s), s).toBe("vowel")
+        }
+    })
+
+    it("classifies prenasalized stops, nasal release and extra tone letters", () => {
+        for (const s of ["ⁿd", "ᵐb", "ᵑɡ", "dⁿ", "tᶣ"]) {
+            expect(getPhonemeKind(s), s).toBe("consonant")
+        }
+        expect(getPhonemeKind("a꜒")).toBe("vowel")
+    })
+
     it("returns null for genuinely non-IPA input", () => {
         expect(getPhonemeKind("€")).toBeNull()
         expect(getPhonemeKind("5")).toBeNull()
@@ -162,5 +178,15 @@ describe("IPA vowel map", () => {
         expect(IPA_VOWEL_MAP["ɚ"]).toEqual({ height: "Mid", backness: "Central", rounded: false })
         expect(IPA_VOWEL_MAP["ɝ"]).toEqual({ height: "Open-mid", backness: "Central", rounded: false })
         expect(getPhonemeKind("ɚ")).toBe("vowel")
+    })
+})
+
+describe("buildConsonantChart: clicks and implosives", () => {
+    it("puts them in their own manner rows, after the pulmonic ones", () => {
+        const { chart, manners } = buildConsonantChart(["p", "ɓ", "ʘ", "ǃ", "ǁ"])
+        expect(manners).toEqual(["Plosive", "Implosive", "Click"])
+        expect(chart["Implosive"]["Bilabial"].voiced).toEqual(["ɓ"])
+        expect(chart["Click"]["Alveolar"].voiceless).toEqual(["ǁ"])
+        expect(chart["Click"]["Postalveolar"].voiceless).toEqual(["ǃ"])
     })
 })

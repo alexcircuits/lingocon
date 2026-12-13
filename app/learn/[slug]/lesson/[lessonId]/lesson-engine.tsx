@@ -34,6 +34,7 @@ interface LessonEngineProps {
   fontUrl?: string | null
   fontFamily?: string | null
   fontScale?: number
+  scriptDirection?: string
   scriptSymbols: ScriptSymbol[]
   acceptRomanizedAnswers?: boolean
 }
@@ -49,7 +50,7 @@ type Screen = "lesson" | "complete" | "failed"
 
 export function LessonEngine({
   lessonId, lessonTitle, exercises, languageSlug, languageName, courseId,
-  fontUrl, fontFamily, fontScale, scriptSymbols, acceptRomanizedAnswers = false,
+  fontUrl, fontFamily, fontScale, scriptDirection, scriptSymbols, acceptRomanizedAnswers = false,
 }: LessonEngineProps) {
   const t = useTranslations("learn.engine")
   const [queue, setQueue]         = useState<Exercise[]>(exercises)
@@ -306,7 +307,7 @@ export function LessonEngine({
 
   return (
     <div className="flex flex-col min-h-screen">
-      <FontLoader fontUrl={fontUrl} fontFamily={fontFamily} fontScale={fontScale} />
+      <FontLoader fontUrl={fontUrl} fontFamily={fontFamily} fontScale={fontScale} scriptDirection={scriptDirection} />
 
       {/* ── Top bar ── */}
       <div className="sticky top-0 z-10 bg-background/95 backdrop-blur border-b border-border/50">

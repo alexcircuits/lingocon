@@ -37,6 +37,7 @@ async function getLanguage(slug: string, userId: string | null) {
       fontUrl: true,
       fontFamily: true,
       fontScale: true,
+      scriptDirection: true,
     },
   })
 
@@ -133,7 +134,7 @@ export default async function StudioLangLayout({
 
   return (
     <StudioLayout language={shellLanguage} moduleTabs={moduleTabs} userPermissions={userPermissions} isOwner={isOwner} hasFullAccess={admin}>
-      <FontLoader fontUrl={language.fontUrl} fontFamily={language.fontFamily} fontScale={language.fontScale} />
+      <FontLoader fontUrl={language.fontUrl} fontFamily={language.fontFamily} fontScale={language.fontScale} scriptDirection={language.scriptDirection} />
       {children}
     </StudioLayout>
   )

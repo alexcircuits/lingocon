@@ -1,5 +1,7 @@
 import { z } from "zod"
 
+import { mediaUrlSchema } from "./url"
+
 export const createGrammarPageSchema = z.object({
   title: z.string().min(1, "Title is required").max(200),
   slug: z
@@ -8,7 +10,7 @@ export const createGrammarPageSchema = z.object({
     .max(200)
     .regex(/^[a-z0-9-]+$/, "Slug must contain only lowercase letters, numbers, and hyphens"),
   content: z.any(), // JSON content from TipTap
-  imageUrl: z.string().url().optional().nullable(),
+  imageUrl: mediaUrlSchema.optional().nullable(),
   order: z.number().int().default(0),
   paradigmId: z.string().optional().nullable(),
   languageId: z.string().min(1),
@@ -24,7 +26,7 @@ export const updateGrammarPageSchema = z.object({
     .regex(/^[a-z0-9-]+$/, "Slug must contain only lowercase letters, numbers, and hyphens")
     .optional(),
   content: z.any().optional(), // JSON content from TipTap
-  imageUrl: z.string().url().optional().nullable(),
+  imageUrl: mediaUrlSchema.optional().nullable(),
   order: z.number().int().optional(),
   paradigmId: z.string().optional().nullable(),
   languageId: z.string().min(1),

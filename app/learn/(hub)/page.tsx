@@ -1,4 +1,5 @@
 import { auth } from "@/auth"
+import { getSiteUrl } from "@/lib/seo"
 import { getDevUserId } from "@/lib/dev-auth"
 import { prisma } from "@/lib/prisma"
 import Image from "next/image"
@@ -18,6 +19,7 @@ export async function generateMetadata() {
   return {
     title: t("metaTitle"),
     description: t("metaDescription"),
+    alternates: { canonical: `${getSiteUrl()}/learn` },
   }
 }
 

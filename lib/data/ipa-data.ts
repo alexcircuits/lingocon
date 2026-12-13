@@ -160,6 +160,9 @@ export function getBaseIpa(symbol: string): string {
         .normalize("NFD")
         .replace(/[\u0300-\u036f\u1dc0-\u1dff]/g, "") // combining marks
         .replace(/[\u02b0-\u02ff]/g, "") // spacing modifier letters: aspiration, labialization, length, etc.
+        // Superscript letters outside that block: prenasalization and nasal release (ᵐb ⁿd ᵑɡ dⁿ),
+        // labial-palatalization (ᶣ), and the extra tone letters (꜒ ꜖).
+        .replace(/[\u1d2c-\u1d6a\u1d9b-\u1dbf\u2070-\u209f\ua700-\ua71f]/g, "")
 }
 
 /**
