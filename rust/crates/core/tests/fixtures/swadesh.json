@@ -26,150 +26,150 @@
     {"id":23,"english":"belly","category":"Body"},
     {"id":24,"english":"breast","category":"Body"},
     {"id":25,"english":"back","category":"Body"},
-    {"id":26,"english":"arm","category":"Body"},
-    {"id":27,"english":"leg","category":"Body"},
-    {"id":28,"english":"skin","category":"Body"},
-    {"id":29,"english":"bone","category":"Body"},
-    {"id":30,"english":"blood","category":"Body"},
-    {"id":31,"english":"heart","category":"Body"},
-    {"id":32,"english":"liver","category":"Body"},
-    {"id":33,"english":"nail","category":"Body"},
-    {"id":34,"english":"horn","category":"Body"},
-    {"id":35,"english":"tail","category":"Body"},
-    {"id":36,"english":"feather","category":"Body"},
-    {"id":37,"english":"egg","category":"Body"},
-    {"id":38,"english":"water","category":"Nature"},
-    {"id":39,"english":"fire","category":"Nature"},
-    {"id":40,"english":"earth","category":"Nature"},
-    {"id":41,"english":"stone","category":"Nature"},
-    {"id":42,"english":"sand","category":"Nature"},
-    {"id":43,"english":"mountain","category":"Nature"},
-    {"id":44,"english":"river","category":"Nature"},
-    {"id":45,"english":"lake","category":"Nature"},
-    {"id":46,"english":"sea","category":"Nature"},
-    {"id":47,"english":"salt","category":"Nature"},
-    {"id":48,"english":"rain","category":"Nature"},
-    {"id":49,"english":"snow","category":"Nature"},
-    {"id":50,"english":"ice","category":"Nature"},
-    {"id":51,"english":"smoke","category":"Nature"},
-    {"id":52,"english":"ash","category":"Nature"},
-    {"id":53,"english":"cloud","category":"Nature"},
-    {"id":54,"english":"fog","category":"Nature"},
-    {"id":55,"english":"sky","category":"Nature"},
-    {"id":56,"english":"wind","category":"Nature"},
-    {"id":57,"english":"sun","category":"Nature"},
-    {"id":58,"english":"moon","category":"Nature"},
-    {"id":59,"english":"star","category":"Nature"},
-    {"id":60,"english":"tree","category":"Nature"},
-    {"id":61,"english":"flower","category":"Nature"},
-    {"id":62,"english":"grass","category":"Nature"},
-    {"id":63,"english":"root","category":"Nature"},
-    {"id":64,"english":"bark","category":"Nature"},
-    {"id":65,"english":"leaf","category":"Nature"},
-    {"id":66,"english":"seed","category":"Nature"},
-    {"id":67,"english":"forest","category":"Nature"},
-    {"id":68,"english":"path","category":"Nature"},
-    {"id":69,"english":"dust","category":"Nature"},
-    {"id":70,"english":"mud","category":"Nature"},
-    {"id":71,"english":"dog","category":"Animals"},
-    {"id":72,"english":"fish","category":"Animals"},
-    {"id":73,"english":"bird","category":"Animals"},
-    {"id":74,"english":"louse","category":"Animals"},
-    {"id":75,"english":"snake","category":"Animals"},
-    {"id":76,"english":"worm","category":"Animals"},
-    {"id":77,"english":"fly","category":"Animals"},
-    {"id":78,"english":"animal","category":"Animals"},
-    {"id":79,"english":"red","category":"Colors"},
-    {"id":80,"english":"green","category":"Colors"},
-    {"id":81,"english":"yellow","category":"Colors"},
-    {"id":82,"english":"white","category":"Colors"},
-    {"id":83,"english":"black","category":"Colors"},
-    {"id":84,"english":"one","category":"Numbers"},
-    {"id":85,"english":"two","category":"Numbers"},
-    {"id":86,"english":"three","category":"Numbers"},
-    {"id":87,"english":"four","category":"Numbers"},
-    {"id":88,"english":"five","category":"Numbers"},
-    {"id":89,"english":"many","category":"Numbers"},
-    {"id":90,"english":"all","category":"Numbers"},
-    {"id":91,"english":"few","category":"Numbers"},
-    {"id":92,"english":"other","category":"Numbers"},
-    {"id":93,"english":"eat","category":"Actions"},
-    {"id":94,"english":"drink","category":"Actions"},
-    {"id":95,"english":"bite","category":"Actions"},
-    {"id":96,"english":"suck","category":"Actions"},
-    {"id":97,"english":"spit","category":"Actions"},
-    {"id":98,"english":"vomit","category":"Actions"},
-    {"id":99,"english":"blow","category":"Actions"},
-    {"id":100,"english":"breathe","category":"Actions"},
-    {"id":101,"english":"laugh","category":"Actions"},
-    {"id":102,"english":"cry","category":"Actions"},
-    {"id":103,"english":"see","category":"Actions"},
-    {"id":104,"english":"hear","category":"Actions"},
-    {"id":105,"english":"know","category":"Actions"},
-    {"id":106,"english":"think","category":"Actions"},
-    {"id":107,"english":"smell","category":"Actions"},
-    {"id":108,"english":"fear","category":"Actions"},
-    {"id":109,"english":"sleep","category":"Actions"},
-    {"id":110,"english":"die","category":"Actions"},
-    {"id":111,"english":"live","category":"Actions"},
-    {"id":112,"english":"kill","category":"Actions"},
-    {"id":113,"english":"fight","category":"Actions"},
-    {"id":114,"english":"hunt","category":"Actions"},
-    {"id":115,"english":"hit","category":"Actions"},
-    {"id":116,"english":"cut","category":"Actions"},
-    {"id":117,"english":"stab","category":"Actions"},
-    {"id":118,"english":"scratch","category":"Actions"},
-    {"id":119,"english":"dig","category":"Actions"},
-    {"id":120,"english":"swim","category":"Actions"},
-    {"id":121,"english":"fly","category":"Actions"},
-    {"id":122,"english":"walk","category":"Actions"},
-    {"id":123,"english":"come","category":"Actions"},
-    {"id":124,"english":"lie","category":"Actions"},
-    {"id":125,"english":"sit","category":"Actions"},
-    {"id":126,"english":"stand","category":"Actions"},
-    {"id":127,"english":"turn","category":"Actions"},
-    {"id":128,"english":"fall","category":"Actions"},
-    {"id":129,"english":"give","category":"Actions"},
-    {"id":130,"english":"hold","category":"Actions"},
-    {"id":131,"english":"squeeze","category":"Actions"},
-    {"id":132,"english":"rub","category":"Actions"},
-    {"id":133,"english":"wash","category":"Actions"},
-    {"id":134,"english":"wipe","category":"Actions"},
-    {"id":135,"english":"pull","category":"Actions"},
-    {"id":136,"english":"push","category":"Actions"},
-    {"id":137,"english":"throw","category":"Actions"},
-    {"id":138,"english":"tie","category":"Actions"},
-    {"id":139,"english":"sew","category":"Actions"},
-    {"id":140,"english":"count","category":"Actions"},
-    {"id":141,"english":"say","category":"Actions"},
-    {"id":142,"english":"sing","category":"Actions"},
-    {"id":143,"english":"play","category":"Actions"},
-    {"id":144,"english":"float","category":"Actions"},
-    {"id":145,"english":"flow","category":"Actions"},
-    {"id":146,"english":"freeze","category":"Actions"},
-    {"id":147,"english":"swell","category":"Actions"},
-    {"id":148,"english":"burn","category":"Actions"},
-    {"id":149,"english":"cook","category":"Actions"},
-    {"id":150,"english":"split","category":"Actions"},
-    {"id":151,"english":"big","category":"Descriptors"},
-    {"id":152,"english":"small","category":"Descriptors"},
-    {"id":153,"english":"long","category":"Descriptors"},
-    {"id":154,"english":"short","category":"Descriptors"},
-    {"id":155,"english":"wide","category":"Descriptors"},
-    {"id":156,"english":"narrow","category":"Descriptors"},
-    {"id":157,"english":"thick","category":"Descriptors"},
-    {"id":158,"english":"thin","category":"Descriptors"},
-    {"id":159,"english":"warm","category":"Descriptors"},
-    {"id":160,"english":"cold","category":"Descriptors"},
-    {"id":161,"english":"full","category":"Descriptors"},
-    {"id":162,"english":"new","category":"Descriptors"},
-    {"id":163,"english":"old","category":"Descriptors"},
-    {"id":164,"english":"good","category":"Descriptors"},
-    {"id":165,"english":"bad","category":"Descriptors"},
-    {"id":166,"english":"round","category":"Descriptors"},
-    {"id":167,"english":"dry","category":"Descriptors"},
-    {"id":168,"english":"wet","category":"Descriptors"},
-    {"id":169,"english":"right","category":"Descriptors"},
+    {"id":26,"english":"leg","category":"Body"},
+    {"id":27,"english":"skin","category":"Body"},
+    {"id":28,"english":"bone","category":"Body"},
+    {"id":29,"english":"blood","category":"Body"},
+    {"id":30,"english":"heart","category":"Body"},
+    {"id":31,"english":"liver","category":"Body"},
+    {"id":32,"english":"nail","category":"Body"},
+    {"id":33,"english":"horn","category":"Body"},
+    {"id":34,"english":"tail","category":"Body"},
+    {"id":35,"english":"feather","category":"Body"},
+    {"id":36,"english":"egg","category":"Body"},
+    {"id":37,"english":"wing","category":"Body"},
+    {"id":38,"english":"fat","category":"Body"},
+    {"id":39,"english":"guts","category":"Body"},
+    {"id":40,"english":"meat","category":"Body"},
+    {"id":41,"english":"water","category":"Nature"},
+    {"id":42,"english":"fire","category":"Nature"},
+    {"id":43,"english":"earth","category":"Nature"},
+    {"id":44,"english":"stone","category":"Nature"},
+    {"id":45,"english":"sand","category":"Nature"},
+    {"id":46,"english":"mountain","category":"Nature"},
+    {"id":47,"english":"river","category":"Nature"},
+    {"id":48,"english":"lake","category":"Nature"},
+    {"id":49,"english":"sea","category":"Nature"},
+    {"id":50,"english":"salt","category":"Nature"},
+    {"id":51,"english":"rain","category":"Nature"},
+    {"id":52,"english":"snow","category":"Nature"},
+    {"id":53,"english":"ice","category":"Nature"},
+    {"id":54,"english":"smoke","category":"Nature"},
+    {"id":55,"english":"ash","category":"Nature"},
+    {"id":56,"english":"cloud","category":"Nature"},
+    {"id":57,"english":"fog","category":"Nature"},
+    {"id":58,"english":"sky","category":"Nature"},
+    {"id":59,"english":"wind","category":"Nature"},
+    {"id":60,"english":"sun","category":"Nature"},
+    {"id":61,"english":"moon","category":"Nature"},
+    {"id":62,"english":"star","category":"Nature"},
+    {"id":63,"english":"tree","category":"Nature"},
+    {"id":64,"english":"flower","category":"Nature"},
+    {"id":65,"english":"grass","category":"Nature"},
+    {"id":66,"english":"root","category":"Nature"},
+    {"id":67,"english":"bark","category":"Nature"},
+    {"id":68,"english":"leaf","category":"Nature"},
+    {"id":69,"english":"seed","category":"Nature"},
+    {"id":70,"english":"forest","category":"Nature"},
+    {"id":71,"english":"dust","category":"Nature"},
+    {"id":72,"english":"stick","category":"Nature"},
+    {"id":73,"english":"fruit","category":"Nature"},
+    {"id":74,"english":"dog","category":"Animals"},
+    {"id":75,"english":"fish","category":"Animals"},
+    {"id":76,"english":"bird","category":"Animals"},
+    {"id":77,"english":"louse","category":"Animals"},
+    {"id":78,"english":"snake","category":"Animals"},
+    {"id":79,"english":"worm","category":"Animals"},
+    {"id":80,"english":"animal","category":"Animals"},
+    {"id":81,"english":"red","category":"Colors"},
+    {"id":82,"english":"green","category":"Colors"},
+    {"id":83,"english":"yellow","category":"Colors"},
+    {"id":84,"english":"white","category":"Colors"},
+    {"id":85,"english":"black","category":"Colors"},
+    {"id":86,"english":"one","category":"Numbers"},
+    {"id":87,"english":"two","category":"Numbers"},
+    {"id":88,"english":"three","category":"Numbers"},
+    {"id":89,"english":"four","category":"Numbers"},
+    {"id":90,"english":"five","category":"Numbers"},
+    {"id":91,"english":"many","category":"Numbers"},
+    {"id":92,"english":"all","category":"Numbers"},
+    {"id":93,"english":"few","category":"Numbers"},
+    {"id":94,"english":"other","category":"Numbers"},
+    {"id":95,"english":"some","category":"Numbers"},
+    {"id":96,"english":"eat","category":"Actions"},
+    {"id":97,"english":"drink","category":"Actions"},
+    {"id":98,"english":"bite","category":"Actions"},
+    {"id":99,"english":"suck","category":"Actions"},
+    {"id":100,"english":"spit","category":"Actions"},
+    {"id":101,"english":"vomit","category":"Actions"},
+    {"id":102,"english":"blow","category":"Actions"},
+    {"id":103,"english":"breathe","category":"Actions"},
+    {"id":104,"english":"laugh","category":"Actions"},
+    {"id":105,"english":"see","category":"Actions"},
+    {"id":106,"english":"hear","category":"Actions"},
+    {"id":107,"english":"know","category":"Actions"},
+    {"id":108,"english":"think","category":"Actions"},
+    {"id":109,"english":"smell","category":"Actions"},
+    {"id":110,"english":"fear","category":"Actions"},
+    {"id":111,"english":"sleep","category":"Actions"},
+    {"id":112,"english":"die","category":"Actions"},
+    {"id":113,"english":"live","category":"Actions"},
+    {"id":114,"english":"kill","category":"Actions"},
+    {"id":115,"english":"fight","category":"Actions"},
+    {"id":116,"english":"hunt","category":"Actions"},
+    {"id":117,"english":"hit","category":"Actions"},
+    {"id":118,"english":"cut","category":"Actions"},
+    {"id":119,"english":"stab","category":"Actions"},
+    {"id":120,"english":"scratch","category":"Actions"},
+    {"id":121,"english":"dig","category":"Actions"},
+    {"id":122,"english":"swim","category":"Actions"},
+    {"id":123,"english":"fly","category":"Actions"},
+    {"id":124,"english":"walk","category":"Actions"},
+    {"id":125,"english":"come","category":"Actions"},
+    {"id":126,"english":"lie","category":"Actions"},
+    {"id":127,"english":"sit","category":"Actions"},
+    {"id":128,"english":"stand","category":"Actions"},
+    {"id":129,"english":"turn","category":"Actions"},
+    {"id":130,"english":"fall","category":"Actions"},
+    {"id":131,"english":"give","category":"Actions"},
+    {"id":132,"english":"hold","category":"Actions"},
+    {"id":133,"english":"squeeze","category":"Actions"},
+    {"id":134,"english":"rub","category":"Actions"},
+    {"id":135,"english":"wash","category":"Actions"},
+    {"id":136,"english":"wipe","category":"Actions"},
+    {"id":137,"english":"pull","category":"Actions"},
+    {"id":138,"english":"push","category":"Actions"},
+    {"id":139,"english":"throw","category":"Actions"},
+    {"id":140,"english":"tie","category":"Actions"},
+    {"id":141,"english":"sew","category":"Actions"},
+    {"id":142,"english":"count","category":"Actions"},
+    {"id":143,"english":"say","category":"Actions"},
+    {"id":144,"english":"sing","category":"Actions"},
+    {"id":145,"english":"play","category":"Actions"},
+    {"id":146,"english":"float","category":"Actions"},
+    {"id":147,"english":"flow","category":"Actions"},
+    {"id":148,"english":"freeze","category":"Actions"},
+    {"id":149,"english":"swell","category":"Actions"},
+    {"id":150,"english":"burn","category":"Actions"},
+    {"id":151,"english":"split","category":"Actions"},
+    {"id":152,"english":"big","category":"Descriptors"},
+    {"id":153,"english":"small","category":"Descriptors"},
+    {"id":154,"english":"long","category":"Descriptors"},
+    {"id":155,"english":"short","category":"Descriptors"},
+    {"id":156,"english":"wide","category":"Descriptors"},
+    {"id":157,"english":"narrow","category":"Descriptors"},
+    {"id":158,"english":"thick","category":"Descriptors"},
+    {"id":159,"english":"thin","category":"Descriptors"},
+    {"id":160,"english":"warm","category":"Descriptors"},
+    {"id":161,"english":"cold","category":"Descriptors"},
+    {"id":162,"english":"full","category":"Descriptors"},
+    {"id":163,"english":"new","category":"Descriptors"},
+    {"id":164,"english":"old","category":"Descriptors"},
+    {"id":165,"english":"good","category":"Descriptors"},
+    {"id":166,"english":"bad","category":"Descriptors"},
+    {"id":167,"english":"round","category":"Descriptors"},
+    {"id":168,"english":"dry","category":"Descriptors"},
+    {"id":169,"english":"wet","category":"Descriptors"},
     {"id":170,"english":"smooth","category":"Descriptors"},
     {"id":171,"english":"sharp","category":"Descriptors"},
     {"id":172,"english":"dull","category":"Descriptors"},
@@ -212,39 +212,39 @@
   "glossCases": [
     {
       "gloss": "eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "Eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "EAT",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "To Eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to  eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to\teat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to\u00a0eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to\u3000eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "toeat",
@@ -260,19 +260,19 @@
     },
     {
       "gloss": "to eat ",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "  eat  ",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "\ufeffeat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "eat\ufeff",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "eat\u0085",
@@ -284,7 +284,7 @@
     },
     {
       "gloss": "eat\u2028",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "eat\u180e",
@@ -296,15 +296,15 @@
     },
     {
       "gloss": "eat\u000b",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "eat\r\n",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "big (in size)",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "(big)",
@@ -324,35 +324,35 @@
     },
     {
       "gloss": "(x) big",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "big (a, b)",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "big, large",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "big; large",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "big/large",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "big,large",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "big ,  large",
-      "matchedIds": [151]
+      "matchedIds": [152]
     },
     {
       "gloss": "sun; star / moon",
-      "matchedIds": [57,58,59]
+      "matchedIds": [60,61,62]
     },
     {
       "gloss": "you",
@@ -420,15 +420,15 @@
     },
     {
       "gloss": "to (be) eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to (x) eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "(to) eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to to eat",
@@ -436,15 +436,15 @@
     },
     {
       "gloss": "to, eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to; eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "right",
-      "matchedIds": [169,180]
+      "matchedIds": [180]
     },
     {
       "gloss": "Right side",
@@ -492,15 +492,15 @@
     },
     {
       "gloss": "worm (earth)",
-      "matchedIds": [76]
+      "matchedIds": [79]
     },
     {
       "gloss": "dust",
-      "matchedIds": [69]
+      "matchedIds": [71]
     },
     {
       "gloss": "snake (any)",
-      "matchedIds": [75]
+      "matchedIds": [78]
     },
     {
       "gloss": "((eat))",
@@ -516,7 +516,7 @@
     },
     {
       "gloss": "to\u2028eat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "to\u0085eat",
@@ -524,7 +524,7 @@
     },
     {
       "gloss": "to\ufeffeat",
-      "matchedIds": [93]
+      "matchedIds": [96]
     },
     {
       "gloss": "I",
@@ -627,580 +627,580 @@
       "matchedIds": [25]
     },
     {
-      "gloss": "arm",
+      "gloss": "leg",
       "matchedIds": [26]
     },
     {
-      "gloss": "leg",
+      "gloss": "skin",
       "matchedIds": [27]
     },
     {
-      "gloss": "skin",
+      "gloss": "bone",
       "matchedIds": [28]
     },
     {
-      "gloss": "bone",
+      "gloss": "blood",
       "matchedIds": [29]
     },
     {
-      "gloss": "blood",
+      "gloss": "heart",
       "matchedIds": [30]
     },
     {
-      "gloss": "heart",
+      "gloss": "liver",
       "matchedIds": [31]
     },
     {
-      "gloss": "liver",
+      "gloss": "nail",
       "matchedIds": [32]
     },
     {
-      "gloss": "nail",
+      "gloss": "horn",
       "matchedIds": [33]
     },
     {
-      "gloss": "horn",
+      "gloss": "tail",
       "matchedIds": [34]
     },
     {
-      "gloss": "tail",
+      "gloss": "feather",
       "matchedIds": [35]
     },
     {
-      "gloss": "feather",
+      "gloss": "egg",
       "matchedIds": [36]
     },
     {
-      "gloss": "egg",
+      "gloss": "wing",
       "matchedIds": [37]
     },
     {
-      "gloss": "water",
+      "gloss": "fat",
       "matchedIds": [38]
     },
     {
-      "gloss": "fire",
+      "gloss": "guts",
       "matchedIds": [39]
     },
     {
-      "gloss": "earth",
+      "gloss": "meat",
       "matchedIds": [40]
     },
     {
-      "gloss": "stone",
+      "gloss": "water",
       "matchedIds": [41]
     },
     {
-      "gloss": "sand",
+      "gloss": "fire",
       "matchedIds": [42]
     },
     {
-      "gloss": "mountain",
+      "gloss": "earth",
       "matchedIds": [43]
     },
     {
-      "gloss": "river",
+      "gloss": "stone",
       "matchedIds": [44]
     },
     {
-      "gloss": "lake",
+      "gloss": "sand",
       "matchedIds": [45]
     },
     {
-      "gloss": "sea",
+      "gloss": "mountain",
       "matchedIds": [46]
     },
     {
-      "gloss": "salt",
+      "gloss": "river",
       "matchedIds": [47]
     },
     {
-      "gloss": "rain",
+      "gloss": "lake",
       "matchedIds": [48]
     },
     {
-      "gloss": "snow",
+      "gloss": "sea",
       "matchedIds": [49]
     },
     {
-      "gloss": "ice",
+      "gloss": "salt",
       "matchedIds": [50]
     },
     {
-      "gloss": "smoke",
+      "gloss": "rain",
       "matchedIds": [51]
     },
     {
-      "gloss": "ash",
+      "gloss": "snow",
       "matchedIds": [52]
     },
     {
-      "gloss": "cloud",
+      "gloss": "ice",
       "matchedIds": [53]
     },
     {
-      "gloss": "fog",
+      "gloss": "smoke",
       "matchedIds": [54]
     },
     {
-      "gloss": "sky",
+      "gloss": "ash",
       "matchedIds": [55]
     },
     {
-      "gloss": "wind",
+      "gloss": "cloud",
       "matchedIds": [56]
     },
     {
-      "gloss": "sun",
+      "gloss": "fog",
       "matchedIds": [57]
     },
     {
-      "gloss": "moon",
+      "gloss": "sky",
       "matchedIds": [58]
     },
     {
-      "gloss": "star",
+      "gloss": "wind",
       "matchedIds": [59]
     },
     {
-      "gloss": "tree",
+      "gloss": "sun",
       "matchedIds": [60]
     },
     {
-      "gloss": "flower",
+      "gloss": "moon",
       "matchedIds": [61]
     },
     {
-      "gloss": "grass",
+      "gloss": "star",
       "matchedIds": [62]
     },
     {
-      "gloss": "root",
+      "gloss": "tree",
       "matchedIds": [63]
     },
     {
-      "gloss": "bark",
+      "gloss": "flower",
       "matchedIds": [64]
     },
     {
-      "gloss": "leaf",
+      "gloss": "grass",
       "matchedIds": [65]
     },
     {
-      "gloss": "seed",
+      "gloss": "root",
       "matchedIds": [66]
     },
     {
-      "gloss": "forest",
+      "gloss": "bark",
       "matchedIds": [67]
     },
     {
-      "gloss": "path",
+      "gloss": "leaf",
       "matchedIds": [68]
     },
     {
-      "gloss": "dust",
+      "gloss": "seed",
       "matchedIds": [69]
     },
     {
-      "gloss": "mud",
+      "gloss": "forest",
       "matchedIds": [70]
     },
     {
-      "gloss": "dog",
+      "gloss": "dust",
       "matchedIds": [71]
     },
     {
-      "gloss": "fish",
+      "gloss": "stick",
       "matchedIds": [72]
     },
     {
-      "gloss": "bird",
+      "gloss": "fruit",
       "matchedIds": [73]
     },
     {
-      "gloss": "louse",
+      "gloss": "dog",
       "matchedIds": [74]
     },
     {
-      "gloss": "snake",
+      "gloss": "fish",
       "matchedIds": [75]
     },
     {
-      "gloss": "worm",
+      "gloss": "bird",
       "matchedIds": [76]
     },
     {
-      "gloss": "fly",
-      "matchedIds": [77,121]
+      "gloss": "louse",
+      "matchedIds": [77]
     },
     {
-      "gloss": "animal",
+      "gloss": "snake",
       "matchedIds": [78]
     },
     {
-      "gloss": "red",
+      "gloss": "worm",
       "matchedIds": [79]
     },
     {
-      "gloss": "green",
+      "gloss": "animal",
       "matchedIds": [80]
     },
     {
-      "gloss": "yellow",
+      "gloss": "red",
       "matchedIds": [81]
     },
     {
-      "gloss": "white",
+      "gloss": "green",
       "matchedIds": [82]
     },
     {
-      "gloss": "black",
+      "gloss": "yellow",
       "matchedIds": [83]
     },
     {
-      "gloss": "one",
+      "gloss": "white",
       "matchedIds": [84]
     },
     {
-      "gloss": "two",
+      "gloss": "black",
       "matchedIds": [85]
     },
     {
-      "gloss": "three",
+      "gloss": "one",
       "matchedIds": [86]
     },
     {
-      "gloss": "four",
+      "gloss": "two",
       "matchedIds": [87]
     },
     {
-      "gloss": "five",
+      "gloss": "three",
       "matchedIds": [88]
     },
     {
-      "gloss": "many",
+      "gloss": "four",
       "matchedIds": [89]
     },
     {
-      "gloss": "all",
+      "gloss": "five",
       "matchedIds": [90]
     },
     {
-      "gloss": "few",
+      "gloss": "many",
       "matchedIds": [91]
     },
     {
-      "gloss": "other",
+      "gloss": "all",
       "matchedIds": [92]
     },
     {
-      "gloss": "eat",
+      "gloss": "few",
       "matchedIds": [93]
     },
     {
-      "gloss": "drink",
+      "gloss": "other",
       "matchedIds": [94]
     },
     {
-      "gloss": "bite",
+      "gloss": "some",
       "matchedIds": [95]
     },
     {
-      "gloss": "suck",
+      "gloss": "eat",
       "matchedIds": [96]
     },
     {
-      "gloss": "spit",
+      "gloss": "drink",
       "matchedIds": [97]
     },
     {
-      "gloss": "vomit",
+      "gloss": "bite",
       "matchedIds": [98]
     },
     {
-      "gloss": "blow",
+      "gloss": "suck",
       "matchedIds": [99]
     },
     {
-      "gloss": "breathe",
+      "gloss": "spit",
       "matchedIds": [100]
     },
     {
-      "gloss": "laugh",
+      "gloss": "vomit",
       "matchedIds": [101]
     },
     {
-      "gloss": "cry",
+      "gloss": "blow",
       "matchedIds": [102]
     },
     {
-      "gloss": "see",
+      "gloss": "breathe",
       "matchedIds": [103]
     },
     {
-      "gloss": "hear",
+      "gloss": "laugh",
       "matchedIds": [104]
     },
     {
-      "gloss": "know",
+      "gloss": "see",
       "matchedIds": [105]
     },
     {
-      "gloss": "think",
+      "gloss": "hear",
       "matchedIds": [106]
     },
     {
-      "gloss": "smell",
+      "gloss": "know",
       "matchedIds": [107]
     },
     {
-      "gloss": "fear",
+      "gloss": "think",
       "matchedIds": [108]
     },
     {
-      "gloss": "sleep",
+      "gloss": "smell",
       "matchedIds": [109]
     },
     {
-      "gloss": "die",
+      "gloss": "fear",
       "matchedIds": [110]
     },
     {
-      "gloss": "live",
+      "gloss": "sleep",
       "matchedIds": [111]
     },
     {
-      "gloss": "kill",
+      "gloss": "die",
       "matchedIds": [112]
     },
     {
-      "gloss": "fight",
+      "gloss": "live",
       "matchedIds": [113]
     },
     {
-      "gloss": "hunt",
+      "gloss": "kill",
       "matchedIds": [114]
     },
     {
-      "gloss": "hit",
+      "gloss": "fight",
       "matchedIds": [115]
     },
     {
-      "gloss": "cut",
+      "gloss": "hunt",
       "matchedIds": [116]
     },
     {
-      "gloss": "stab",
+      "gloss": "hit",
       "matchedIds": [117]
     },
     {
-      "gloss": "scratch",
+      "gloss": "cut",
       "matchedIds": [118]
     },
     {
-      "gloss": "dig",
+      "gloss": "stab",
       "matchedIds": [119]
     },
     {
-      "gloss": "swim",
+      "gloss": "scratch",
       "matchedIds": [120]
     },
     {
-      "gloss": "fly",
-      "matchedIds": [77,121]
+      "gloss": "dig",
+      "matchedIds": [121]
     },
     {
-      "gloss": "walk",
+      "gloss": "swim",
       "matchedIds": [122]
     },
     {
-      "gloss": "come",
+      "gloss": "fly",
       "matchedIds": [123]
     },
     {
-      "gloss": "lie",
+      "gloss": "walk",
       "matchedIds": [124]
     },
     {
-      "gloss": "sit",
+      "gloss": "come",
       "matchedIds": [125]
     },
     {
-      "gloss": "stand",
+      "gloss": "lie",
       "matchedIds": [126]
     },
     {
-      "gloss": "turn",
+      "gloss": "sit",
       "matchedIds": [127]
     },
     {
-      "gloss": "fall",
+      "gloss": "stand",
       "matchedIds": [128]
     },
     {
-      "gloss": "give",
+      "gloss": "turn",
       "matchedIds": [129]
     },
     {
-      "gloss": "hold",
+      "gloss": "fall",
       "matchedIds": [130]
     },
     {
-      "gloss": "squeeze",
+      "gloss": "give",
       "matchedIds": [131]
     },
     {
-      "gloss": "rub",
+      "gloss": "hold",
       "matchedIds": [132]
     },
     {
-      "gloss": "wash",
+      "gloss": "squeeze",
       "matchedIds": [133]
     },
     {
-      "gloss": "wipe",
+      "gloss": "rub",
       "matchedIds": [134]
     },
     {
-      "gloss": "pull",
+      "gloss": "wash",
       "matchedIds": [135]
     },
     {
-      "gloss": "push",
+      "gloss": "wipe",
       "matchedIds": [136]
     },
     {
-      "gloss": "throw",
+      "gloss": "pull",
       "matchedIds": [137]
     },
     {
-      "gloss": "tie",
+      "gloss": "push",
       "matchedIds": [138]
     },
     {
-      "gloss": "sew",
+      "gloss": "throw",
       "matchedIds": [139]
     },
     {
-      "gloss": "count",
+      "gloss": "tie",
       "matchedIds": [140]
     },
     {
-      "gloss": "say",
+      "gloss": "sew",
       "matchedIds": [141]
     },
     {
-      "gloss": "sing",
+      "gloss": "count",
       "matchedIds": [142]
     },
     {
-      "gloss": "play",
+      "gloss": "say",
       "matchedIds": [143]
     },
     {
-      "gloss": "float",
+      "gloss": "sing",
       "matchedIds": [144]
     },
     {
-      "gloss": "flow",
+      "gloss": "play",
       "matchedIds": [145]
     },
     {
-      "gloss": "freeze",
+      "gloss": "float",
       "matchedIds": [146]
     },
     {
-      "gloss": "swell",
+      "gloss": "flow",
       "matchedIds": [147]
     },
     {
-      "gloss": "burn",
+      "gloss": "freeze",
       "matchedIds": [148]
     },
     {
-      "gloss": "cook",
+      "gloss": "swell",
       "matchedIds": [149]
     },
     {
-      "gloss": "split",
+      "gloss": "burn",
       "matchedIds": [150]
     },
     {
-      "gloss": "big",
+      "gloss": "split",
       "matchedIds": [151]
     },
     {
-      "gloss": "small",
+      "gloss": "big",
       "matchedIds": [152]
     },
     {
-      "gloss": "long",
+      "gloss": "small",
       "matchedIds": [153]
     },
     {
-      "gloss": "short",
+      "gloss": "long",
       "matchedIds": [154]
     },
     {
-      "gloss": "wide",
+      "gloss": "short",
       "matchedIds": [155]
     },
     {
-      "gloss": "narrow",
+      "gloss": "wide",
       "matchedIds": [156]
     },
     {
-      "gloss": "thick",
+      "gloss": "narrow",
       "matchedIds": [157]
     },
     {
-      "gloss": "thin",
+      "gloss": "thick",
       "matchedIds": [158]
     },
     {
-      "gloss": "warm",
+      "gloss": "thin",
       "matchedIds": [159]
     },
     {
-      "gloss": "cold",
+      "gloss": "warm",
       "matchedIds": [160]
     },
     {
-      "gloss": "full",
+      "gloss": "cold",
       "matchedIds": [161]
     },
     {
-      "gloss": "new",
+      "gloss": "full",
       "matchedIds": [162]
     },
     {
-      "gloss": "old",
+      "gloss": "new",
       "matchedIds": [163]
     },
     {
-      "gloss": "good",
+      "gloss": "old",
       "matchedIds": [164]
     },
     {
-      "gloss": "bad",
+      "gloss": "good",
       "matchedIds": [165]
     },
     {
-      "gloss": "round",
+      "gloss": "bad",
       "matchedIds": [166]
     },
     {
-      "gloss": "dry",
+      "gloss": "round",
       "matchedIds": [167]
     },
     {
-      "gloss": "wet",
+      "gloss": "dry",
       "matchedIds": [168]
     },
     {
-      "gloss": "right",
-      "matchedIds": [169,180]
+      "gloss": "wet",
+      "matchedIds": [169]
     },
     {
       "gloss": "smooth",
@@ -1244,7 +1244,7 @@
     },
     {
       "gloss": "right",
-      "matchedIds": [169,180]
+      "matchedIds": [180]
     },
     {
       "gloss": "left",
