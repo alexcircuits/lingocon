@@ -1,8 +1,8 @@
 import crypto from "crypto"
 import { prisma } from "@/lib/prisma"
 
-const VERIFICATION_EXPIRY_HOURS = 24
-const PASSWORD_RESET_EXPIRY_HOURS = 1
+export const VERIFICATION_EXPIRY_HOURS = 24
+export const PASSWORD_RESET_EXPIRY_HOURS = 1
 const EMAIL_CHANGE_EXPIRY_HOURS = 1
 const RATE_LIMIT_MINUTES = 2
 

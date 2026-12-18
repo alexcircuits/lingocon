@@ -198,7 +198,9 @@
     "openCollective": "OpenCollective",
     "cookies": "Cookies & statistics",
     "toolsWeUse": "Tools we use",
-    "about": "About LingoCon"
+    "about": "About LingoCon",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy"
   },
   "cookies": {
     "notice": {
@@ -335,7 +337,7 @@
     "signInSubtitle": "Sign in to manage your languages",
     "noAccount": "Don't have an account?",
     "hasAccount": "Already have an account?",
-    "termsNotice": "By signing in, you agree to our Terms of Service and Privacy Policy.",
+    "termsNotice": "By signing in, you agree to the <terms>Terms of Use</terms> and confirm that you have read the <privacy>Privacy Policy</privacy>.",
     "backToHome": "Back to home",
     "backToSignIn": "Back to sign in",
     "emailLabel": "Email",
@@ -1702,5 +1704,37 @@
     "toolsIntro": "LingoCon is a small project. These are the tools we plan, build and run it with:",
     "contactTitle": "Contact",
     "contact": "Questions or ideas? <link>Contact us</link>."
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "updated": "Last updated {date}",
+    "onThisPage": "On this page",
+    "languagesNote": "This document is available in English and Ukrainian.",
+    "versions": "Document language",
+    "termsMetaTitle": "Terms of Use",
+    "termsMetaDescription": "The agreement between you and LingoCon: your account, your content, the word generator and the rules.",
+    "privacyMetaTitle": "Privacy Policy",
+    "privacyMetaDescription": "What personal data LingoCon keeps, why, who else handles it, and your rights.",
+    "prompt": {
+      "title": "Terms of Use and Privacy Policy",
+      "intro": "LingoCon now has proper Terms of Use and a Privacy Policy. In short:",
+      "pointOwnership": "Your languages and words stay yours.",
+      "pointControl": "You can export your languages or delete your account at any time.",
+      "pointGenerator": "Public languages may help LingoCon's built-in word generator suggest better words. You can switch this off at any time.",
+      "readMore": "Read the <terms>Terms of Use</terms> and the <privacy>Privacy Policy</privacy>.",
+      "accept": "Accept",
+      "error": "Couldn't save. Please try again."
+    },
+    "wordGenerator": {
+      "title": "Word generator",
+      "label": "Let the word generator learn from my public languages",
+      "hint": "When this is off, your languages are left out the next time the generator learns.",
+      "signIn": "<link>Sign in</link> to change this for your languages.",
+      "savedOn": "Your public languages can help the word generator.",
+      "savedOff": "Your languages will be left out of the word generator.",
+      "error": "Couldn't save. Please try again.",
+      "more": "<link>How the word generator works</link>"
+    },
+    "registerNotice": "By creating an account, you agree to the <terms>Terms of Use</terms> and confirm that you have read the <privacy>Privacy Policy</privacy>."
   }
 }

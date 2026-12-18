@@ -1,5 +1,6 @@
 import { randomInt } from "crypto"
 import bcrypt from "bcryptjs"
+import { LEGAL_VERSION } from "../../lib/legal/config"
 import type { BrowserContext, Page, Route } from "@playwright/test"
 import { E2E_LANGUAGES, E2E_USERS, type E2eRole } from "../data"
 import { createScratchLanguage, db, userId, type ScratchLanguage } from "../db"
@@ -98,6 +99,7 @@ export async function createScratchUser(
       isAdmin: options.admin ?? false,
       isSuspended: options.suspended ?? false,
       suspendedAt: options.suspended ? new Date() : null,
+      termsAcceptedVersion: LEGAL_VERSION,
     },
     select: { id: true },
   })

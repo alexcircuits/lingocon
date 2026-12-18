@@ -10,6 +10,7 @@
  */
 import { PrismaClient, type Prisma } from "@prisma/client"
 import bcrypt from "bcryptjs"
+import { LEGAL_VERSION } from "../lib/legal/config"
 import { E2E_LANGUAGES, E2E_PASSWORD, E2E_USERS, type E2eRole } from "./data"
 
 function assertTestDatabase(databaseUrl: string | undefined): void {
@@ -43,6 +44,8 @@ async function upsertUsers(): Promise<Record<E2eRole, string>> {
       isAdmin: role === "admin",
       isSuspended: role === "suspended",
       suspendedAt: role === "suspended" ? new Date("2026-01-01T00:00:00Z") : null,
+      // Seeded people have accepted the current terms, so the prompt does not cover the pages.
+      termsAcceptedVersion: LEGAL_VERSION,
     }
     const row = await prisma.user.upsert({
       where: { email: user.email },

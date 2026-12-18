@@ -9,6 +9,7 @@ import { sendVerificationEmail, sendPasswordResetEmail } from "@/lib/email"
 import { headers } from "next/headers"
 import { rateLimit } from "@/lib/rate-limit"
 import { clientIpFromHeaders, normalizeEmail } from "@/lib/request-ip"
+import { LEGAL_VERSION } from "@/lib/legal/config"
 
 const signUpSchema = z.object({
     name: z.string().trim().min(2, "Name must be at least 2 characters").max(100, "Name is too long"),
@@ -54,6 +55,9 @@ export async function registerUser(formData: FormData): Promise<AuthActionResult
                 name: name.trim(),
                 email,
                 password: hashedPassword,
+                // The form says that creating the account accepts the current Terms of Use.
+                termsAcceptedVersion: LEGAL_VERSION,
+                termsAcceptedAt: new Date(),
             },
         })
 

@@ -239,8 +239,12 @@ export default async function PublicLanguagePage({
     name: `${language.name} — Constructed Language Documentation`,
     description: language.description || `Documentation for the constructed language ${language.name}, including dictionary entries, grammar pages, and scripts.`,
     url: `${siteUrl}/lang/${language.slug}`,
-    creator: { "@type": "Organization", name: "LingoCon", url: siteUrl },
-    license: "https://creativecommons.org/licenses/by/4.0/",
+    // The language belongs to its creator, not to LingoCon, and no open license was ever granted
+    // (Terms of Use, "Your content stays yours"): name the creator and claim no license.
+    creator: language.owner?.name
+      ? { "@type": "Person", name: language.owner.name, url: `${siteUrl}/users/${language.owner.id}` }
+      : undefined,
+    publisher: { "@type": "Organization", name: "LingoCon", url: siteUrl },
     isAccessibleForFree: true,
     keywords: ["conlang", "constructed language", language.name, "linguistics", "grammar", "lexicon"],
   }

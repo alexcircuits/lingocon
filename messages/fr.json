@@ -198,7 +198,9 @@
     "openCollective": "OpenCollective",
     "cookies": "Cookies et statistiques",
     "toolsWeUse": "Nos outils",
-    "about": "À propos de LingoCon"
+    "about": "À propos de LingoCon",
+    "terms": "Conditions d’utilisation",
+    "privacy": "Politique de confidentialité"
   },
   "cookies": {
     "notice": {
@@ -335,7 +337,7 @@
     "signInSubtitle": "Connectez-vous pour gérer vos langues",
     "noAccount": "Vous n'avez pas de compte ?",
     "hasAccount": "Vous avez déjà un compte ?",
-    "termsNotice": "En vous connectant, vous acceptez nos Conditions d'utilisation et notre Politique de confidentialité.",
+    "termsNotice": "En vous connectant, vous acceptez les <terms>Conditions d’utilisation</terms> et confirmez avoir lu la <privacy>Politique de confidentialité</privacy>.",
     "backToHome": "Retour à l'accueil",
     "backToSignIn": "Retour à la connexion",
     "emailLabel": "E-mail",
@@ -1702,5 +1704,37 @@
     "toolsIntro": "LingoCon est un petit projet. Voici les outils avec lesquels nous le planifions, le construisons et le faisons tourner :",
     "contactTitle": "Contact",
     "contact": "Des questions ou des idées ? <link>Contactez-nous</link>."
+  },
+  "legal": {
+    "eyebrow": "Juridique",
+    "updated": "Dernière mise à jour : {date}",
+    "onThisPage": "Sur cette page",
+    "languagesNote": "Ce document est disponible en anglais et en ukrainien.",
+    "versions": "Langue du document",
+    "termsMetaTitle": "Conditions d’utilisation",
+    "termsMetaDescription": "L’accord entre vous et LingoCon : votre compte, votre contenu, le générateur de mots et les règles.",
+    "privacyMetaTitle": "Politique de confidentialité",
+    "privacyMetaDescription": "Les données personnelles que LingoCon conserve, pourquoi, qui d’autre les traite, et vos droits.",
+    "prompt": {
+      "title": "Conditions d’utilisation et Politique de confidentialité",
+      "intro": "LingoCon a désormais de vraies Conditions d’utilisation et une vraie Politique de confidentialité. En bref :",
+      "pointOwnership": "Vos langues et vos mots restent à vous.",
+      "pointControl": "Vous pouvez exporter vos langues ou supprimer votre compte à tout moment.",
+      "pointGenerator": "Les langues publiques peuvent aider le générateur de mots intégré à LingoCon à proposer de meilleurs mots. Vous pouvez désactiver cette option à tout moment.",
+      "readMore": "Lisez les <terms>Conditions d’utilisation</terms> et la <privacy>Politique de confidentialité</privacy>.",
+      "accept": "Accepter",
+      "error": "Impossible d’enregistrer. Veuillez réessayer."
+    },
+    "wordGenerator": {
+      "title": "Générateur de mots",
+      "label": "Laisser le générateur de mots apprendre de mes langues publiques",
+      "hint": "Quand cette option est désactivée, vos langues sont écartées la prochaine fois que le générateur apprend.",
+      "signIn": "<link>Connectez-vous</link> pour modifier ce réglage pour vos langues.",
+      "savedOn": "Vos langues publiques peuvent aider le générateur de mots.",
+      "savedOff": "Vos langues seront écartées du générateur de mots.",
+      "error": "Impossible d’enregistrer. Veuillez réessayer.",
+      "more": "<link>Comment fonctionne le générateur de mots</link>"
+    },
+    "registerNotice": "En créant un compte, vous acceptez les <terms>Conditions d’utilisation</terms> et confirmez avoir lu la <privacy>Politique de confidentialité</privacy>."
   }
 }

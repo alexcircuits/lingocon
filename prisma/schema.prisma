@@ -33,7 +33,13 @@ model User {
   suspendedAt   DateTime?
   suspendReason String?   @db.Text
   adminNotes    String?   @db.Text
-  
+
+  // Terms of Use / Privacy Policy: the version (LEGAL_VERSION in lib/legal/config.ts) last accepted.
+  termsAcceptedVersion String?
+  termsAcceptedAt      DateTime?
+  // Terms of Use, "The word generator": true keeps this user's public languages out of it.
+  wordGeneratorOptOut  Boolean   @default(false)
+
   createdAt     DateTime  @default(now())
   updatedAt     DateTime  @updatedAt
 

@@ -143,6 +143,7 @@ export const nextAuthConfig = {
           email: user.email,
           name: user.name,
           image: user.image,
+          termsAcceptedVersion: user.termsAcceptedVersion,
         }
       },
     }),
@@ -156,13 +157,15 @@ export const nextAuthConfig = {
         token.id = user.id
         token.name = user.name
         token.image = user.image
+        // OAuth users come from the adapter (the whole row); password users from authorize().
+        token.termsVersion = user.termsAcceptedVersion ?? null
       }
       
       // Re-fetch from DB when session is updated (e.g. after profile edit)
       if (trigger === "update" && token.id) {
         const dbUser = await prisma.user.findUnique({
           where: { id: token.id as string },
-          select: { name: true, image: true, email: true },
+          select: { name: true, image: true, email: true, termsAcceptedVersion: true },
         })
         if (dbUser) {
           token.name = dbUser.name
@@ -172,6 +175,7 @@ export const nextAuthConfig = {
           token.email = dbUser.email
           // Auth.js builds session.user.image from `picture` (set at sign-in): keep it in step.
           token.picture = dbUser.image
+          token.termsVersion = dbUser.termsAcceptedVersion
         }
       }
       return token
@@ -190,6 +194,8 @@ export const nextAuthConfig = {
         if (token.name) session.user.name = token.name as string
         // A removed avatar is null and must clear the picture; tokens without `image` keep theirs.
         if (token.image !== undefined) session.user.image = token.image as string | null
+        // Sessions issued before the field existed have no value: unknown, not "never accepted".
+        if (token.termsVersion !== undefined) session.user.termsVersion = token.termsVersion
       }
       return session
     },

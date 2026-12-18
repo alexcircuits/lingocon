@@ -16,6 +16,7 @@ import { Loader2, ArrowLeft, User, Shield, Bell, Trash2 } from "lucide-react"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { PaletteSwitcher } from "@/components/palette-switcher"
 import { ChangeEmailSection } from "@/components/settings/change-email-section"
+import { WordGeneratorSettingsCard } from "@/components/legal/word-generator-settings-card"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import { useTranslations } from "next-intl"
@@ -262,6 +263,8 @@ export default function SettingsPage() {
                                 </div>
                             </CardContent>
                         </Card>
+
+                        <WordGeneratorSettingsCard />
 
                         <Card className="border-destructive/50">
                             <CardHeader>

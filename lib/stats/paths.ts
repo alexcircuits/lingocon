@@ -70,6 +70,7 @@ export const PAGE_ROUTES = [
   "/modules",
   "/modules/[slug]",
   "/modules/docs",
+  "/privacy",
   "/register",
   "/reset-password",
   "/search",
@@ -100,6 +101,7 @@ export const PAGE_ROUTES = [
   "/studio/lang/[slug]/translate",
   "/survey",
   "/survey/[slug]",
+  "/terms",
   "/users/[userId]",
   "/verify-email",
 ] as const

@@ -60,7 +60,10 @@ export default async function LoginPage({
 
               <div className="mt-6 text-center">
                 <p className="text-xs text-muted-foreground">
-                  {t("termsNotice")}
+                  {t.rich("termsNotice", {
+                    terms: (chunks) => <Link href="/terms" className="underline underline-offset-4 hover:text-foreground">{chunks}</Link>,
+                    privacy: (chunks) => <Link href="/privacy" className="underline underline-offset-4 hover:text-foreground">{chunks}</Link>,
+                  })}
                 </p>
               </div>
             </CardContent>

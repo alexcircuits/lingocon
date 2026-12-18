@@ -198,7 +198,9 @@
     "openCollective": "OpenCollective",
     "cookies": "Toupinoù ha stadegoù",
     "toolsWeUse": "Hon ostilhoù",
-    "about": "Diwar-benn LingoCon"
+    "about": "Diwar-benn LingoCon",
+    "terms": "Divizoù Implijout",
+    "privacy": "Reolennoù Prevezded"
   },
   "cookies": {
     "notice": {
@@ -335,7 +337,7 @@
     "signInSubtitle": "Kevreit evit merañ ho yezhoù",
     "noAccount": "N'ho peus kont ebet ?",
     "hasAccount": "Ur gont ho peus dija ?",
-    "termsNotice": "En ur gevreañ e savit a-du gant hor Divizoù Implijout hag hor Reolennoù Prevezded.",
+    "termsNotice": "En ur gevreañ e savit a-du gant an <terms>Divizoù Implijout</terms> hag e kadarnait ho peus lennet ar <privacy>Reolennoù Prevezded</privacy>.",
     "backToHome": "Distreiñ d'ar penn-kentañ",
     "backToSignIn": "Distreiñ da gevreañ",
     "emailLabel": "Postel",
@@ -1702,5 +1704,37 @@
     "toolsIntro": "LingoCon a zo ur raktres bihan. Setu an ostilhoù a implijomp d'e steuñviñ, d'e sevel ha d'e lakaat da vont en-dro :",
     "contactTitle": "Darempred",
     "contact": "Goulennoù pe mennozhioù ? <link>Skrivit deomp</link>."
+  },
+  "legal": {
+    "eyebrow": "Titouroù lezennel",
+    "updated": "Hizivadur diwezhañ : {date}",
+    "onThisPage": "War ar bajenn-mañ",
+    "languagesNote": "An teul-mañ a zo hegerz e saozneg hag e ukraineg.",
+    "versions": "Yezh an teul",
+    "termsMetaTitle": "Divizoù Implijout",
+    "termsMetaDescription": "An emglev etrezoc'h ha LingoCon : ho kont, ho tanvez, ar saver gerioù hag ar reolennoù.",
+    "privacyMetaTitle": "Reolennoù Prevezded",
+    "privacyMetaDescription": "Peseurt roadennoù personel a vir LingoCon, perak, piv all a ra ganto, hag ho kwirioù.",
+    "prompt": {
+      "title": "Divizoù Implijout ha Reolennoù Prevezded",
+      "intro": "Bremañ ez eus Divizoù Implijout ha Reolennoù Prevezded gwirion gant LingoCon. E berr gomzoù :",
+      "pointOwnership": "Ho yezhoù hag ho kerioù a chom deoc'h.",
+      "pointControl": "Gallout a rit ezporzhiañ ho yezhoù pe dilemel ho kont pa garit.",
+      "pointGenerator": "Ar yezhoù foran a c'hall sikour saver gerioù LingoCon da ginnig gerioù gwelloc'h. Gallout a rit lazhañ an dra-se pa garit.",
+      "readMore": "Lennit an <terms>Divizoù Implijout</terms> hag ar <privacy>Reolennoù Prevezded</privacy>.",
+      "accept": "Asantiñ",
+      "error": "N'eus ket bet gallet enrollañ. Klaskit en-dro."
+    },
+    "wordGenerator": {
+      "title": "Saver Gerioù",
+      "label": "Lezel ar saver gerioù da zeskiñ diwar ma yezhoù foran",
+      "hint": "Pa vez lazhet, e vo lezet ho yezhoù a-gostez ar wech all ma tesko ar saver.",
+      "signIn": "<link>Kevreit</link> evit cheñch an dra-se evit ho yezhoù.",
+      "savedOn": "Gallout a ra ho yezhoù foran sikour ar saver gerioù.",
+      "savedOff": "Lezet e vo ho yezhoù a-gostez gant ar saver gerioù.",
+      "error": "N'eus ket bet gallet enrollañ. Klaskit en-dro.",
+      "more": "<link>Penaos ez a en-dro ar saver gerioù</link>"
+    },
+    "registerNotice": "En ur grouiñ ur gont e savit a-du gant an <terms>Divizoù Implijout</terms> hag e kadarnait ho peus lennet ar <privacy>Reolennoù Prevezded</privacy>."
   }
 }

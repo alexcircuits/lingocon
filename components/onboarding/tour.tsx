@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/dialog"
 import { Button } from "@/components/ui/button"
 import { ChevronLeft, ChevronRight, X, Sparkles } from "lucide-react"
+import { useTermsPromptOpen } from "@/lib/legal/prompt-state"
 
 export interface TourStep {
   id: string
@@ -37,6 +38,8 @@ export function Tour({ steps, onComplete, onSkip, storageKey = "tour-completed" 
   const [currentStep, setCurrentStep] = useState(0)
   const [isOpen, setIsOpen] = useState(false)
   const [highlightedElement, setHighlightedElement] = useState<HTMLElement | null>(null)
+  // The Terms of Use prompt goes first: the tour starts once it has been accepted.
+  const termsPromptOpen = useTermsPromptOpen()
 
   useEffect(() => {
     // Check if tour has been completed
@@ -91,7 +94,7 @@ export function Tour({ steps, onComplete, onSkip, storageKey = "tour-completed" 
     onSkip?.()
   }
 
-  if (!isOpen || steps.length === 0) return null
+  if (!isOpen || termsPromptOpen || steps.length === 0) return null
 
   const step = steps[currentStep]
   const progress = ((currentStep + 1) / steps.length) * 100

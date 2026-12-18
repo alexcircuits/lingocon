@@ -11,6 +11,8 @@ import { AchievementListener } from "@/components/achievement-listener";
 import { ChunkErrorListener } from "@/components/chunk-error-listener"
 import { VisitStats } from "@/components/visit-stats";
 import { CookieNotice } from "@/components/cookie-notice";
+import { TermsPrompt } from "@/components/legal/terms-prompt";
+import { needsLegalAcceptance } from "@/lib/legal/acceptance";
 import { SessionProvider } from "next-auth/react";
 import { ThemeProvider } from "@/components/theme-provider";
 import { MotionConfigProvider } from "@/components/motion-config-provider";
@@ -185,6 +187,7 @@ export default async function RootLayout({
     }),
   ]);
   const skipLabel = common("skipToContent");
+  const showTermsPrompt = await needsLegalAcceptance(session);
 
   return (
     <html lang={locale} suppressHydrationWarning>
@@ -221,6 +224,7 @@ export default async function RootLayout({
                 <ChunkErrorListener />
                 <VisitStats />
                 <CookieNotice />
+                {showTermsPrompt && <TermsPrompt />}
               <Toaster
                 position="bottom-right"
                 toastOptions={{

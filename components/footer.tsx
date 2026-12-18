@@ -32,6 +32,8 @@ export function Footer() {
         { name: t("about"), href: "/about" },
         { name: t("contact"), href: "/contact" },
         { name: t("donate"), href: "/donate" },
+        { name: t("terms"), href: "/terms" },
+        { name: t("privacy"), href: "/privacy" },
         { name: t("cookies"), href: "/cookies" },
         { name: t("github"), href: "https://github.com/alexcircuits/lingocon", external: true },
     ]

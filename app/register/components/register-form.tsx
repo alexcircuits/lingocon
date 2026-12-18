@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -12,6 +13,7 @@ import { registerUser } from "@/app/actions/user-auth"
 
 export function RegisterForm() {
     const t = useTranslations("auth")
+    const tLegal = useTranslations("legal")
     const [isLoading, setIsLoading] = useState(false)
     const router = useRouter()
 
@@ -79,6 +81,12 @@ export function RegisterForm() {
                 )}
                 {t("createAccountButton")}
             </Button>
+            <p className="text-xs text-muted-foreground text-center leading-relaxed">
+                {tLegal.rich("registerNotice", {
+                    terms: (chunks) => <Link href="/terms" className="underline underline-offset-4 hover:text-foreground">{chunks}</Link>,
+                    privacy: (chunks) => <Link href="/privacy" className="underline underline-offset-4 hover:text-foreground">{chunks}</Link>,
+                })}
+            </p>
         </form>
     )
 }

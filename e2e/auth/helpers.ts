@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto"
 import bcrypt from "bcryptjs"
+import { LEGAL_VERSION } from "../../lib/legal/config"
 import { expect, unique, type Page } from "../fixtures"
 import { db } from "../db"
 
@@ -18,7 +19,8 @@ export function scratchEmail(prefix: string): string {
   return `e2e-${prefix}-${unique()}@e2e.test`
 }
 
-export async function createScratchUser(options: { verified?: boolean } = {}): Promise<ScratchUser> {
+/** `acceptedTerms: false` leaves the current Terms of Use unaccepted, so the prompt shows. */
+export async function createScratchUser(options: { verified?: boolean; acceptedTerms?: boolean } = {}): Promise<ScratchUser> {
   const email = scratchEmail("user")
   const password = `Scratch-${unique()}-pass`
   const name = `Scratch ${unique()}`
@@ -28,6 +30,7 @@ export async function createScratchUser(options: { verified?: boolean } = {}): P
       name,
       password: await bcrypt.hash(password, 10),
       emailVerified: options.verified === false ? null : new Date(),
+      termsAcceptedVersion: options.acceptedTerms === false ? null : LEGAL_VERSION,
     },
     select: { id: true },
   })
