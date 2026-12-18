@@ -1717,23 +1717,23 @@
     "privacyMetaDescription": "What personal data LingoCon keeps, why, who else handles it, and your rights.",
     "prompt": {
       "title": "Terms of Use and Privacy Policy",
-      "intro": "LingoCon now has proper Terms of Use and a Privacy Policy. In short:",
+      "intro": "We've updated the Terms of Use and Privacy Policy. In short:",
       "pointOwnership": "Your languages and words stay yours.",
       "pointControl": "You can export your languages or delete your account at any time.",
-      "pointGenerator": "Public languages may help LingoCon's built-in word generator suggest better words. You can switch this off at any time.",
+      "pointGenerator": "Public languages may help LingoCon's tools, such as the word generator, get better. You can switch this off at any time.",
       "readMore": "Read the <terms>Terms of Use</terms> and the <privacy>Privacy Policy</privacy>.",
       "accept": "Accept",
       "error": "Couldn't save. Please try again."
     },
     "wordGenerator": {
-      "title": "Word generator",
-      "label": "Let the word generator learn from my public languages",
-      "hint": "When this is off, your languages are left out the next time the generator learns.",
+      "title": "Learning from public languages",
+      "label": "Let LingoCon's tools learn from my public languages",
+      "hint": "When this is off, your languages are left out the next time the tools learn.",
       "signIn": "<link>Sign in</link> to change this for your languages.",
-      "savedOn": "Your public languages can help the word generator.",
-      "savedOff": "Your languages will be left out of the word generator.",
+      "savedOn": "Your public languages can help LingoCon's tools.",
+      "savedOff": "Your languages will be left out when LingoCon's tools learn.",
       "error": "Couldn't save. Please try again.",
-      "more": "<link>How the word generator works</link>"
+      "more": "<link>How this works</link>"
     },
     "registerNotice": "By creating an account, you agree to the <terms>Terms of Use</terms> and confirm that you have read the <privacy>Privacy Policy</privacy>."
   }

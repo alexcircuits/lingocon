@@ -1,13 +1,17 @@
 /**
- * The current version of the Terms of Use and the Privacy Policy, as one date.
+ * The current version of the Terms of Use and the Privacy Policy: the date, plus `.N` for a later
+ * version on the same day. Stored in users.termsAcceptedVersion.
  *
- * Bumping it asks every signed-in user to accept again (see `TermsPrompt`), so change it only
+ * Changing it asks every signed-in user to accept again (see `TermsPrompt`), so change it only
  * when the documents change in a way that matters, and say what changed in the prompt.
+ *
+ * History: 2026-12-18 first version (the word generator learns from public dictionaries' words);
+ * 2026-12-18.2 LingoCon's tools may learn from everything public in public languages.
  */
-export const LEGAL_VERSION = "2026-12-18"
+export const LEGAL_VERSION = "2026-12-18.2"
 
 /** Shown as "Last updated" on both documents. */
-export const LEGAL_UPDATED = new Date(`${LEGAL_VERSION}T00:00:00Z`)
+export const LEGAL_UPDATED = new Date("2026-12-18T00:00:00Z")
 
 /**
  * Who runs LingoCon, as the documents name them. `{{operatorName}}` and `{{email}}` in the

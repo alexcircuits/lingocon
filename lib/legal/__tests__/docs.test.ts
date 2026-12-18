@@ -75,6 +75,11 @@ describe("the legal documents", () => {
     expect(section!.body).toMatch(/on by default/i)
     expect(section!.body).toMatch(/switch it off at any time/i)
     expect(section!.body).toMatch(/private or unlisted languages/i)
+    // Version 2026-12-18.2: the tools may learn from everything public, never from drafts or comments.
+    expect(section!.body).toMatch(/everything that is public in public languages/)
+    expect(section!.body).toMatch(/grammar pages, published articles and texts/)
+    expect(section!.body).toMatch(/drafts, comments and your account details/)
+    expect(section!.body).toMatch(/already learned|learned before that stays/)
   })
 
   it("states the real retention periods (Privacy Policy vs. code)", () => {
@@ -116,6 +121,10 @@ describe("the Ukrainian versions (language law No. 2704-VIII, art. 27)", () => {
     expect(section).toMatch(/увімкнено за замовчуванням/)
     expect(section).toMatch(/будь-коли можете це вимкнути/)
     expect(section).toMatch(/приватні мови та мови за посиланням/)
+    expect(section).toMatch(/усе, що є публічним у публічних мовах/)
+    expect(section).toMatch(/сторінки граматики, опубліковані статті й тексти/)
+    expect(section).toMatch(/чернетки, коментарі й дані вашого облікового запису/)
+    expect(section).toMatch(/навчилися раніше, у них залишається/)
   })
 
   it("states the real retention periods", () => {

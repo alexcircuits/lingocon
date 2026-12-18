@@ -21,7 +21,7 @@ This policy explains what personal data LingoCon keeps, why, who else handles it
 
 - **To run your account and LingoCon:** to show your work, save your progress and send account emails (confirming your address, resetting your password, warning about email changes). Legal basis: our agreement with you, the [Terms of Use](/terms).
 - **To keep LingoCon safe and working:** to stop abuse and spam, fix errors and count visits. Legal basis: our legitimate interest in a safe, working service.
-- **To improve the word generator:** with words from public dictionaries, as the [Terms of Use](/terms#word-generator) explain. Legal basis: our legitimate interest in better tools for creators. You can switch this off at any time.
+- **To improve LingoCon's tools, such as the word generator:** with the content of public languages, as the [Terms of Use](/terms#word-generator) explain. Legal basis: our legitimate interest in better tools for creators. You can switch this off at any time.
 - **To meet legal duties:** for example, to answer a valid court order. Legal basis: legal obligation.
 
 We send no marketing emails.
@@ -62,7 +62,7 @@ You can:
 - download your languages at any time from each language's settings;
 - delete your account in [Settings](/settings);
 - ask us for a copy of all your data, or ask us to correct it, delete it or limit how we use it;
-- object to how we use your data, including switching off the [word generator](/terms#word-generator);
+- object to how we use your data, including switching off [learning from your languages](/terms#word-generator);
 - complain to a data protection authority. In Ukraine this is the Ukrainian Parliament Commissioner for Human Rights; in the EU, the authority in your country.
 
 Write to [{{email}}](mailto:{{email}}). We answer within one month.

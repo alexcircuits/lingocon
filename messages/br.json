@@ -1717,23 +1717,23 @@
     "privacyMetaDescription": "Peseurt roadennoù personel a vir LingoCon, perak, piv all a ra ganto, hag ho kwirioù.",
     "prompt": {
       "title": "Divizoù Implijout ha Reolennoù Prevezded",
-      "intro": "Bremañ ez eus Divizoù Implijout ha Reolennoù Prevezded gwirion gant LingoCon. E berr gomzoù :",
+      "intro": "Hizivaet hon eus an Divizoù Implijout hag ar Reolennoù Prevezded. E berr gomzoù :",
       "pointOwnership": "Ho yezhoù hag ho kerioù a chom deoc'h.",
       "pointControl": "Gallout a rit ezporzhiañ ho yezhoù pe dilemel ho kont pa garit.",
-      "pointGenerator": "Ar yezhoù foran a c'hall sikour saver gerioù LingoCon da ginnig gerioù gwelloc'h. Gallout a rit lazhañ an dra-se pa garit.",
+      "pointGenerator": "Ar yezhoù foran a c'hall sikour ostilhoù LingoCon, evel ar saver gerioù, da vezañ gwelloc'h. Gallout a rit lazhañ an dra-se pa garit.",
       "readMore": "Lennit an <terms>Divizoù Implijout</terms> hag ar <privacy>Reolennoù Prevezded</privacy>.",
       "accept": "Asantiñ",
       "error": "N'eus ket bet gallet enrollañ. Klaskit en-dro."
     },
     "wordGenerator": {
-      "title": "Saver Gerioù",
-      "label": "Lezel ar saver gerioù da zeskiñ diwar ma yezhoù foran",
-      "hint": "Pa vez lazhet, e vo lezet ho yezhoù a-gostez ar wech all ma tesko ar saver.",
+      "title": "Deskiñ diwar ar yezhoù foran",
+      "label": "Lezel ostilhoù LingoCon da zeskiñ diwar ma yezhoù foran",
+      "hint": "Pa vez lazhet, e vo lezet ho yezhoù a-gostez ar wech all ma tesko an ostilhoù.",
       "signIn": "<link>Kevreit</link> evit cheñch an dra-se evit ho yezhoù.",
-      "savedOn": "Gallout a ra ho yezhoù foran sikour ar saver gerioù.",
-      "savedOff": "Lezet e vo ho yezhoù a-gostez gant ar saver gerioù.",
+      "savedOn": "Gallout a ra ho yezhoù foran sikour ostilhoù LingoCon.",
+      "savedOff": "Lezet e vo ho yezhoù a-gostez pa zesko ostilhoù LingoCon.",
       "error": "N'eus ket bet gallet enrollañ. Klaskit en-dro.",
-      "more": "<link>Penaos ez a en-dro ar saver gerioù</link>"
+      "more": "<link>Penaos ez a en-dro</link>"
     },
     "registerNotice": "En ur grouiñ ur gont e savit a-du gant an <terms>Divizoù Implijout</terms> hag e kadarnait ho peus lennet ar <privacy>Reolennoù Prevezded</privacy>."
   }

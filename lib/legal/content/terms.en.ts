@@ -23,7 +23,7 @@ LingoCon is a non-profit project run by {{operatorName}}, a private individual b
 
 Your languages, dictionaries, grammar pages, scripts, fonts, articles, texts, courses, comments, modules and uploads are your content. You own it, or it belongs to whoever licensed it to you.
 
-To run LingoCon, we need your permission to work with it. You give us a free, worldwide, non-exclusive permission to store, copy and show your content, and to change its format where the site needs to: for example to build pages, previews, search results and exports, to play pronunciations, to keep backups, and to improve the word generator as described below. For public content, this includes showing it to anyone. This permission ends when you delete the content or your account, apart from the cases described below.
+To run LingoCon, we need your permission to work with it. You give us a free, worldwide, non-exclusive permission to store, copy and show your content, and to change its format where the site needs to: for example to build pages, previews, search results and exports, to play pronunciations, to keep backups, and to teach LingoCon's tools as described below. For public content, this includes showing it to anyone. This permission ends when you delete the content or your account, apart from the cases described below.
 
 - **Private** languages can be seen only by you and the collaborators you invite.
 - **Unlisted** languages can be seen by anyone who has the link.
@@ -38,14 +38,14 @@ Some things stay after you delete them, because other people built on them:
 
 Make sure you have the right to upload what you upload, especially fonts and images.
 
-## The word generator {#word-generator}
+## The word generator and other tools {#word-generator}
 
-LingoCon has a word generator that suggests new words for your language. To make its suggestions better, we may teach it which sounds and letters usually go together, using the dictionaries of public languages.
+LingoCon has tools that help people build and learn languages, such as the word generator, which suggests new words for your language. To make these tools better, we may teach them from the public languages on LingoCon.
 
-- **What it may use:** the words in public dictionaries: how they are written and pronounced, and labels such as part of speech.
-- **What it never uses:** private or unlisted languages, grammar pages, articles, texts, comments and your account details.
-- **No copying:** suggestions that match words already in someone's dictionary are left out.
-- **Your choice:** this is on by default for public languages. You can switch it off at any time, here or in [Settings](/settings). When it is off, your languages are left out the next time the generator learns.
+- **What they may use:** everything that is public in public languages: dictionaries (words, meanings, pronunciation, etymology and example sentences), grammar pages, published articles and texts, paradigms, scripts, published courses and public language families.
+- **What they never use:** private or unlisted languages, drafts, comments and your account details.
+- **No copying:** the word generator leaves out suggestions that match words already in someone's dictionary.
+- **Your choice:** this is on by default for public languages. You can switch it off at any time, here or in [Settings](/settings). When it is off, your languages are left out the next time the tools learn, and so is anything you delete. What the tools learned before that stays in them.
 
 ## Rules {#rules}
 

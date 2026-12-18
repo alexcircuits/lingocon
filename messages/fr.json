@@ -1717,23 +1717,23 @@
     "privacyMetaDescription": "Les données personnelles que LingoCon conserve, pourquoi, qui d’autre les traite, et vos droits.",
     "prompt": {
       "title": "Conditions d’utilisation et Politique de confidentialité",
-      "intro": "LingoCon a désormais de vraies Conditions d’utilisation et une vraie Politique de confidentialité. En bref :",
+      "intro": "Nous avons mis à jour les Conditions d’utilisation et la Politique de confidentialité. En bref :",
       "pointOwnership": "Vos langues et vos mots restent à vous.",
       "pointControl": "Vous pouvez exporter vos langues ou supprimer votre compte à tout moment.",
-      "pointGenerator": "Les langues publiques peuvent aider le générateur de mots intégré à LingoCon à proposer de meilleurs mots. Vous pouvez désactiver cette option à tout moment.",
+      "pointGenerator": "Les langues publiques peuvent aider les outils de LingoCon, comme le générateur de mots, à s’améliorer. Vous pouvez désactiver cette option à tout moment.",
       "readMore": "Lisez les <terms>Conditions d’utilisation</terms> et la <privacy>Politique de confidentialité</privacy>.",
       "accept": "Accepter",
       "error": "Impossible d’enregistrer. Veuillez réessayer."
     },
     "wordGenerator": {
-      "title": "Générateur de mots",
-      "label": "Laisser le générateur de mots apprendre de mes langues publiques",
-      "hint": "Quand cette option est désactivée, vos langues sont écartées la prochaine fois que le générateur apprend.",
+      "title": "Apprentissage à partir des langues publiques",
+      "label": "Laisser les outils de LingoCon apprendre de mes langues publiques",
+      "hint": "Quand cette option est désactivée, vos langues sont écartées la prochaine fois que les outils apprennent.",
       "signIn": "<link>Connectez-vous</link> pour modifier ce réglage pour vos langues.",
-      "savedOn": "Vos langues publiques peuvent aider le générateur de mots.",
-      "savedOff": "Vos langues seront écartées du générateur de mots.",
+      "savedOn": "Vos langues publiques peuvent aider les outils de LingoCon.",
+      "savedOff": "Vos langues seront écartées de l’apprentissage des outils de LingoCon.",
       "error": "Impossible d’enregistrer. Veuillez réessayer.",
-      "more": "<link>Comment fonctionne le générateur de mots</link>"
+      "more": "<link>Comment cela fonctionne</link>"
     },
     "registerNotice": "En créant un compte, vous acceptez les <terms>Conditions d’utilisation</terms> et confirmez avoir lu la <privacy>Politique de confidentialité</privacy>."
   }
